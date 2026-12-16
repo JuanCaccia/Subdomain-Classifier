@@ -1,0 +1,3079 @@
+{
+  "schema_version": 1,
+  "name": "functional_terms",
+  "source": "functional-terms.txt",
+  "origin_file": "data/functional-terms-ranked.csv",
+  "entries": [
+    {
+      "term": "static",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Static content",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "m",
+      "categories": [
+        "mobile"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Mobile (short)",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "admin",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Admin panel",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "pay",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Payment",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "blog",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Blog",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "shop",
+      "categories": [
+        "business_application",
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Online shop",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "home",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Homepage",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "portal",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Portal",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "dashboard",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Dashboard",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Mobile",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "wap",
+      "categories": [
+        "mobile"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "WAP/mobile",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "store",
+      "categories": [
+        "business_application",
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Store",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "news",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "News",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "crm",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Customer relationship mgmt",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "forum",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Forum",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "wiki",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Wiki",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "user",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "User",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "analytics",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Analytics",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bi",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Business intelligence",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "support",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Support",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "login",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Login page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "my",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "My (personal)",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "reporting",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Reporting",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "forums",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Forums",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "help",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Help center",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "agent",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Agent service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "account",
+      "categories": [
+        "customer_portal",
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Account management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "data",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Data service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "chat",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Chat",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "auth",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Authentication",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "report",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Report",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "media",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Media",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "link",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Link",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "users",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Users",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "docs",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Documentation",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "img",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Images (abbrev)",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "intelligence",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Intelligence",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "stats",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Statistics",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "go",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Go / redirect",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "service",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bbs",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Bulletin board",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "website",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Website",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "metrics",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Metrics",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "reports",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Reports",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "connect",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Connect",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "dashboards",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Dashboards",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "internal",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Internal",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "info",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Information",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "online",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Online",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "checkout",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Checkout",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "site",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Site",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "chart",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data",
+      "description": "Chart / visualization",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "insight",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Insight",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "status",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Status page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "community",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Community",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bot",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Bot",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "erp",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Enterprise resource planning",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "services",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Services",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "panel",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Control panel",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "wallet",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Digital wallet",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "assets",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Assets",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bigdata",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Big data",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "accounts",
+      "categories": [
+        "customer_portal",
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Accounts service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "console",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Management console",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "files",
+      "categories": [
+        "storage",
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Files",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "members",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Members",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "events",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Events",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "search",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Search",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "video",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Video",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "track",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Analytics",
+      "description": "Tracking",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "sso",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Single sign-on",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "download",
+      "categories": [
+        "storage",
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Download",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "manager",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Manager",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "tickets",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Support",
+      "description": "Ticketing system",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "hub",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Hub / portal",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "images",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Images",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "svc",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Service (abbrev)",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "crypto",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Cryptocurrency",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "pos",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Point of sale",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "order",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Order management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "adm",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Admin (abbrev)",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "click",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Analytics",
+      "description": "Click tracking",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "billing",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Billing",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "landing",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Landing page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "library",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Library / docs",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "content",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Content management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "links",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User-facing",
+      "description": "Links",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "tracking",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Tracking",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "monitor",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Monitoring",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "ads",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Advertising",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "backoffice",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Back office",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "mm",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Market making",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "manage",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Management interface",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "share",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Social",
+      "description": "Share / sharing",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "event",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Event / conference",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "payment",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Payment service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "art",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Art / creative",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "doc",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Documentation (singular)",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "identity",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Identity service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "monitoring",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Monitoring",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "direct",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Access",
+      "description": "Direct access/API",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "control",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Control",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "developer",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Developer portal",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "management",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Admin / Management",
+      "description": "Management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "get",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "HTTP",
+      "description": "GET endpoint",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "health",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Health check",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "stream",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Streaming",
+      "description": "Data/video streaming",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "travel",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Services",
+      "description": "Travel service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "view",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "View endpoint",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "upload",
+      "categories": [
+        "storage",
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Upload",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "template",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Template manager",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "por",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Compliance",
+      "description": "Proof of reserves",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "labs",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Research",
+      "description": "Research labs",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "invoice",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Invoice",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "join",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User",
+      "description": "Join / registration",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "quiz",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Quiz / assessment",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "mkt",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Marketing abbreviation",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "payments",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Payments",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "market",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Marketplace",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "videos",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Video content",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "kb",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Knowledge base",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "register",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Registration",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "blogs",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Blogs",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "logs",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Logs",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "campaign",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Campaign management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "config",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Configuration",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "apply",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User",
+      "description": "Apply / application",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "cart",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Shopping cart",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "plugin",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Plugin system",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "idp",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Identity provider",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "eshop",
+      "categories": [
+        "business_application",
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "E-shop / e-commerce",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "engine",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Engine / processing",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "downloads",
+      "categories": [
+        "storage",
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Downloads",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "directory",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Directory listing",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "domain",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Domain service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "card",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Card service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "playground",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "API playground",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "webinar",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Webinar platform",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "iam",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Identity & access mgmt",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "w3",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Web3",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "profile",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User",
+      "description": "User profile",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "verify",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth",
+      "description": "Verification endpoint",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "signup",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Registration page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "onboarding",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User",
+      "description": "User onboarding",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bridge",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Cross-chain bridge",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "try",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User",
+      "description": "Try / trial",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "broker",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Broker service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "faq",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "FAQ",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "ingest",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data",
+      "description": "Data ingestion",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "brand",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Brand assets",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "merchant",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Merchant",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "notifications",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Messaging",
+      "description": "Push notifications",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "invest",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Investment",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "trust",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Security",
+      "description": "Trust and safety",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "asset",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Asset management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "affiliates",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Affiliate program",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "consumer",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Consumer service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "oauth",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "OAuth server",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "explorer",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Block explorer",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "uploads",
+      "categories": [
+        "storage",
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Media / Static",
+      "description": "Uploads",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "feed",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data",
+      "description": "Data feed",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "session",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Session management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "privacy",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Legal",
+      "description": "Privacy policy",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "echo",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Testing",
+      "description": "Echo / health check",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "cafe",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Services",
+      "description": "Cafe / internet cafe",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "notify",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Messaging",
+      "description": "Notifications short",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "reset",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth",
+      "description": "Password/state reset",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "token",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Token service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "tax",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Tax service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "documents",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Document management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "nft",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Non-Fungible Token",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "price",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Pricing service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "webhooks",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "Webhooks endpoint",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "trading",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Trading platform",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "dist",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Distribution",
+      "description": "Distribution / CDN",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "sdk",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Software Development Kit",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "apk",
+      "categories": [
+        "mobile"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Mobile",
+      "description": "Android Package",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "location",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Services",
+      "description": "Geolocation service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "patient",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Health",
+      "description": "Patient portal",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "documentation",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content / Web",
+      "description": "Full documentation",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "university",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Education",
+      "description": "University / learning",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "tree",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data",
+      "description": "Tree / hierarchy",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "kyc",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Compliance",
+      "description": "Know Your Customer",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bounce",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Email",
+      "description": "Email bounce",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "saml",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "SAML endpoint",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "signin",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "Sign-in page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "storefront",
+      "categories": [
+        "business_application",
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Commerce",
+      "description": "Storefront",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "date",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Date / scheduling",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "pricing",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Pricing page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "information",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Information page",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "contest",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Contest / competition",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "growth",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Growth team",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "risk",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Risk management",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "supply",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Business",
+      "description": "Supply chain",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "logging",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data / Analytics",
+      "description": "Logging",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "ota",
+      "categories": [
+        "mobile"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Mobile",
+      "description": "Over-The-Air updates",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "settings",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Settings",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "referral",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Referral program",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "arena",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "AI",
+      "description": "Model arena / competition",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "swap",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Token swap",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "coin",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Cryptocurrency coin",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "oidc",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth / Access",
+      "description": "OpenID Connect",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "ctf",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Security",
+      "description": "Capture The Flag",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "progress",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Progress tracker",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "chain",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Blockchain chain",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "ide",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "IDE / dev environment",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "universe",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "AI",
+      "description": "Universe / simulation",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "noreply",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Email",
+      "description": "No-reply address",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "finder",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Search",
+      "description": "Finder/search tool",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "translation",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Translation / i18n",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "transaction",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Transaction service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "stake",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Staking",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "apidocs",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Docs",
+      "description": "API documentation",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "podcasts",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Podcasts",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "refer",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Marketing",
+      "description": "Referral short",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "reward",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Loyalty",
+      "description": "Rewards program",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "dao",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Decentralized Autonomous Org",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "rule",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Logic",
+      "description": "Business rules engine",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "webview",
+      "categories": [
+        "mobile"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Mobile",
+      "description": "WebView endpoint",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "crash",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Monitoring",
+      "description": "Crash reporting",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "rum",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Monitoring",
+      "description": "Real User Monitoring",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "option",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Options/settings",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "microservice",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Config / Internal",
+      "description": "Microservice",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "evm",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Ethereum Virtual Machine",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "rescue",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Recovery",
+      "description": "Rescue/recovery mode",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "prediction",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "AI / ML",
+      "description": "Prediction service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "paynow",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Pay now action",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "layer",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "Layer 1/2",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "grants",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Business",
+      "description": "Grants program",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "due",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Due / billing",
+      "ambiguous": true,
+      "priority": 14
+    },
+    {
+      "term": "equity",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Equity / stocks",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "annualreport",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Annual report",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "cookbook",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Docs",
+      "description": "Cookbook / guides",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "exports",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Data",
+      "description": "Data exports",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "exercise",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Exercise / training",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "coordinator",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Service coordinator",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "glossary",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Glossary / docs",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "localization",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Localization / i18n",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "borrower",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Borrower service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "institutional",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Institutional clients",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "custody",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Custody service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "labeling",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "AI",
+      "description": "Data labeling",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "fullstack",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Full-stack service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "bulkmail",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Email",
+      "description": "Bulk mail service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "marketdata",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Market data feed",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "onramp",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "User",
+      "description": "Onramp / onboarding",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "watchlist",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Watchlist feature",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "sampling",
+      "categories": [
+        "monitoring"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Monitoring",
+      "description": "Data sampling",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "l10n",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Content",
+      "description": "Localization abbreviation",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "alignment",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Core",
+      "description": "Alignment service",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "liquidation",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Liquidation engine",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "deriv",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "Derivatives",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "passcode",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Auth",
+      "description": "Passcode / auth code",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "onchain",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Blockchain",
+      "description": "On-chain",
+      "ambiguous": false,
+      "priority": 14
+    },
+    {
+      "term": "vasp",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Compliance",
+      "description": "Virtual Asset Service Provider",
+      "ambiguous": false,
+      "priority": 14
+    }
+  ]
+}

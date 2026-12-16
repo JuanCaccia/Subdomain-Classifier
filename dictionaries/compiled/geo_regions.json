@@ -1,0 +1,1108 @@
+{
+  "schema_version": 1,
+  "name": "geo_regions",
+  "source": "geo-regions.txt",
+  "origin_file": "data/geo-regions-ranked.csv",
+  "entries": [
+    {
+      "term": "mx",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Mexico",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "in",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "India",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "us",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "United States",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "my",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Malaysia",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "fr",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "France",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "de",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Germany",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "es",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Spain",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "br",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Brazil",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "uk",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "United Kingdom",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "eu",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code / Meta-region",
+      "description": "Europe / European Union",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "it",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Italy",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ca",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Canada",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "id",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Indonesia",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "nl",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Netherlands",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ru",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Russia",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "pl",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Poland",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "au",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Australia",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "cn",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "China",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "pt",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Portugal",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ar",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Argentina",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "jp",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Japan",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "tr",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Turkey",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "at",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Austria",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "east",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "East",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "west",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "West",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "se",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Sweden",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ch",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Switzerland",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sg",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Singapore",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "colo",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Datacenter",
+      "description": "Colocation",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "tw",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Taiwan",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "global",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "Global",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "th",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Thailand",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "za",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "South Africa",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "man",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Manchester IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "na",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "North America",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sa",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "South America",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "central",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "Central",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "hk",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Hong Kong",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ph",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Philippines",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ams",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Amsterdam",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "vn",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Vietnam",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "kr",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "South Korea",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "seo",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Seoul IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ie",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Code",
+      "description": "Ireland",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "lax",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Los Angeles",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "atl",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Atlanta",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sea",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Seattle IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "south",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "South",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "fra",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Frankfurt",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "nyc",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "New York City",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "lon",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "London",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "spanish",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Language",
+      "description": "Spanish locale",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "us1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Numbered Region",
+      "description": "US region 1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "syd",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Sydney",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "emea",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "Europe/Middle East/Africa",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "tg",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Country Codes",
+      "description": "Telegram / Togo",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "eu1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Numbered Region",
+      "description": "EU region 1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "north",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "North",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "dc1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Datacenter",
+      "description": "Datacenter 1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "dc2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Datacenter",
+      "description": "Datacenter 2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "mia",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Miami",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "par",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Paris",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "iad",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Washington DC (Ashburn)",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sjc",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "San Jose",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "us2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Numbered Region",
+      "description": "US region 2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sha",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Shanghai IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "southeast",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "Southeast",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "apac",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "Asia-Pacific",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ap1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Numbered Region",
+      "description": "Asia-Pacific 1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "dc3",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Datacenter",
+      "description": "Datacenter 3",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sto",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Stockholm IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "mad",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Madrid IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "vie",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Vienna IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "dfw",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Dallas",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "waw",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Warsaw IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sin",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Singapore (IATA)",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ord",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Chicago",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sgp",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Singapore",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "northeast",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "Northeast",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "pdx",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Portland",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "dub",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Dublin",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "scl",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Santiago IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "latam",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "Latin America",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "sfo",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "San Francisco",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "eu2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Numbered Region",
+      "description": "EU region 2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "hkg",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Hong Kong",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "lhr",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "London Heathrow IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "lim",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Lima IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "bom",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Mumbai",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "gru",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Sao Paulo",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "ap2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Numbered Region",
+      "description": "Asia-Pacific 2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "tyo",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Tokyo IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "americas",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Meta-region",
+      "description": "Americas",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "cdg",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Paris (CDG)",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "useast1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "us-east-1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "jnb",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Johannesburg IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "tuk",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Tukwila WA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "northwest",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "Northwest",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "okc",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Oklahoma City IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "southwest",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Directional",
+      "description": "Southwest",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "uswest2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "us-west-2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "nrt",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "City / DC Code",
+      "description": "Tokyo (Narita)",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "eze",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "Airport/City",
+      "description": "Buenos Aires IATA",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "euwest1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "eu-west-1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "useast2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "us-east-2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "uswest1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "us-west-1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "eucentral1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "eu-central-1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "apsoutheast2",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "ap-southeast-2",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "apsoutheast1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "ap-southeast-1",
+      "ambiguous": false,
+      "priority": 5
+    },
+    {
+      "term": "apnortheast1",
+      "categories": [],
+      "semantic_role": "geo",
+      "is_product": false,
+      "subcategory": "AWS Region",
+      "description": "ap-northeast-1",
+      "ambiguous": false,
+      "priority": 5
+    }
+  ]
+}

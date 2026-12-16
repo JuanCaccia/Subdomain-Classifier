@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "name": "cicd_devops",
+  "source": "cicd-devops.txt",
+  "origin_file": "data/cicd-devops-ranked.csv",
+  "entries": [
+    {
+      "term": "git",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Version Control",
+      "description": "Git",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "gitlab",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "GitLab CI",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "ci",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Continuous integration",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "argo",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Argo",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "jenkins",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Jenkins",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "pipeline",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Pipeline",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "cicd",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "CI/CD",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "registry",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "Container/package registry",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "build",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Build",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "release",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Release",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "cd",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Continuous deployment",
+      "ambiguous": true,
+      "priority": 20
+    },
+    {
+      "term": "argocd",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "ArgoCD",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "nexus",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Artifacts",
+      "description": "Nexus Repository",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "deploy",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Deploy",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "repo",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "Repository",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "npm",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "NPM registry",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "svn",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Version Control",
+      "description": "SVN",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "gitea",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Version Control",
+      "description": "Gitea",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "scm",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Version Control",
+      "description": "Source control",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "harbor",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Artifacts",
+      "description": "Harbor Registry",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "drone",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Drone CI",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "sonarqube",
+      "categories": [
+        "cicd",
+        "security"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Code Quality",
+      "description": "SonarQube",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "deployment",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Deployment",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "repository",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "Repository (full)",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "sonar",
+      "categories": [
+        "cicd",
+        "security"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Code Quality",
+      "description": "Sonar",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "packages",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "Packages",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "maven",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "Maven repository",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "bitbucket",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Version Control",
+      "description": "Bitbucket",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "artifactory",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Artifacts",
+      "description": "JFrog Artifactory",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "promote",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Promote",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "rollback",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Rollback",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "travis",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Travis CI",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "pypi",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Artifacts",
+      "description": "PyPI registry",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "woodpecker",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Woodpecker CI",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "forgejo",
+      "categories": [
+        "code_repository"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Version Control",
+      "description": "Forgejo",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "tekton",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Tekton",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "circleci",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "CircleCI",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "rollout",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "Rollout",
+      "ambiguous": false,
+      "priority": 20
+    },
+    {
+      "term": "concourse",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "CI/CD Tool",
+      "description": "Concourse CI",
+      "ambiguous": false,
+      "priority": 20
+    }
+  ]
+}
