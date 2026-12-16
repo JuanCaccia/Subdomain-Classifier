@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "name": "org_terms",
+  "source": "org-terms.txt",
+  "origin_file": "data/org-terms-ranked.csv",
+  "entries": [
+    {
+      "term": "customer",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Customer",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "client",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Client",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "data",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Data team",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "partner",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Partner",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "office",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Office",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "ai",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Artificial intelligence",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "cs",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Support",
+      "description": "Customer service",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "clients",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Clients",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "rd",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "R&D",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "research",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Research",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "corp",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Corporate",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "ui",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "UI design",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "customers",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Customers",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "platform",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Platform team",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "finance",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Finance",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "eng",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Engineering (abbrev)",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "hr",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Human resources",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "hq",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Headquarters",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "ml",
+      "categories": [
+        "analytics"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Machine learning",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "marketing",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Marketing",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "extranet",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Extranet",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "ops",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Operations",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "sales",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Sales",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "design",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Design",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "team",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Team",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "staff",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Staff",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "partners",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Partners",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "group",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Group",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "devops",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "DevOps",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "security",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Security",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "corporate",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Corporate (full)",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "sec",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Security (abbrev)",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "product",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Product",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "enterprise",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Corporate",
+      "description": "Enterprise",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "engineering",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Engineering",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "legal",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Legal",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "ux",
+      "categories": [],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "UX design",
+      "ambiguous": true,
+      "priority": 10
+    },
+    {
+      "term": "vendor",
+      "categories": [
+        "customer_portal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Vendor",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "employee",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Employee",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "sre",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Site reliability engineering",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "compliance",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Department",
+      "description": "Compliance",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "contractor",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Stakeholders",
+      "description": "Contractor",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "infosec",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Roles / Teams",
+      "description": "Information security",
+      "ambiguous": false,
+      "priority": 10
+    },
+    {
+      "term": "itops",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "org",
+      "is_product": false,
+      "subcategory": "Operations",
+      "description": "IT Operations",
+      "ambiguous": false,
+      "priority": 10
+    }
+  ]
+}

@@ -1,0 +1,1498 @@
+{
+  "schema_version": 1,
+  "name": "infra_roles",
+  "source": "infra-roles.txt",
+  "origin_file": "data/infra-roles-ranked.csv",
+  "entries": [
+    {
+      "term": "www",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "World wide web",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mail",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "webmail",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Web-based email client",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "api",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "API endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "app",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Application",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "host",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Host",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "smtp",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "SMTP server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ftp",
+      "categories": [
+        "storage",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "FTP",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "pop",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "POP server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "remote",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Remote access",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vpn",
+      "categories": [
+        "security",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "VPN",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "web",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Web server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "backend",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Backend service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "email",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Email service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mx",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail exchange",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "imap",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "IMAP server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "server",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "cdn",
+      "categories": [
+        "static_content",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Content delivery network",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ns",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "Name server",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "apps",
+      "categories": [
+        "business_application"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Applications (plural)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ns1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "Name server 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "reverse",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Reverse proxy",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "gw",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Gateway (abbrev)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ns2",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "Name server 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vps",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Virtual private server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "www1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Web server instance 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "gateway",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "API/service gateway",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "rdweb",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "RD Web Access",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "dns",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "DNS server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "pop3",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "POP3 server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "rdp",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Remote desktop",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mail2",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail server 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "srv",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Server (abbrev)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mysql",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "MySQL",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "citrix",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Networking / Remote Access",
+      "description": "Citrix access",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ws",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "WebSocket / web service",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "ssh",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "SSH",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "node",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Node",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "kafka",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Message Queue",
+      "description": "Apache Kafka",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "sslvpn",
+      "categories": [
+        "security",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "SSL VPN",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "correo",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Email (Spanish)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "proxy",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Proxy server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vip",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Virtual IP / VIP endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mail1",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail server 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mail3",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail server 3",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mx1",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail exchange 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "www3",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Web server instance 3",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "dns1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "DNS server 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "server1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Server instance 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "www2",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Web server instance 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "www4",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Web server instance 4",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "relay",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Relay server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "db",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Database",
+      "description": "Database",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "doh",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "DNS over HTTPS",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "doh1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "DNS over HTTPS instance 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "resolver1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "DNS resolver 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vdi",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Virtual desktop",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "resolver",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "DNS resolver",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vm",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Virtual machine",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mx2",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "Mail exchange 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "be",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Backend (abbrev)",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "cm",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Server",
+      "description": "Connection Manager",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "lb",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Load balancer",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "nas",
+      "categories": [
+        "storage",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Network attached storage",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "jobs",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Job services",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "edge",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Edge node",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "server2",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Server instance 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "fe",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Frontend (abbrev)",
+      "ambiguous": true,
+      "priority": 18
+    },
+    {
+      "term": "rdg",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Remote desktop gateway",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "smtp1",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "SMTP server 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "smtp2",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Mail / Email",
+      "description": "SMTP server 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "router",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Network",
+      "description": "Request router",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "frontend",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Frontend service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "sip",
+      "categories": [
+        "communication",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "SIP/VoIP",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "origin",
+      "categories": [
+        "infrastructure",
+        "static_content"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Origin server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "sql",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Database",
+      "description": "SQL database",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vpn1",
+      "categories": [
+        "security",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "VPN instance 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ns3",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "DNS",
+      "description": "Name server 3",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "job",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Job service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vpn2",
+      "categories": [
+        "security",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "VPN instance 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "cache",
+      "categories": [
+        "infrastructure",
+        "static_content"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Cache server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "webhook",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Webhook endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "rest",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "REST API endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "worker",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Worker process",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "apis",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "API endpoints (plural)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "task",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Task service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ingress",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Load Balancing / Proxy",
+      "description": "Ingress controller",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "tunnel",
+      "categories": [
+        "security",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "Tunnel",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "graphql",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "GraphQL API endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "rabbitmq",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Message Queue",
+      "description": "RabbitMQ",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "sftp",
+      "categories": [
+        "storage",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Networking / Remote Access",
+      "description": "SFTP",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "wss",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Secure WebSocket",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "rpc",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Remote procedure call",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "grpc",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "gRPC endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "controller",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Server",
+      "description": "Controller node",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "redis",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "Redis cache/database",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "bff",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "Backend-For-Frontend",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "node1",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Node instance 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "cron",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Cron scheduler",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "queue",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Message Queue",
+      "description": "Queue service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "db1",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Database",
+      "description": "Database instance 1",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mq",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Message Queue",
+      "description": "Message queue",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mongo",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "MongoDB",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "scheduler",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Task scheduler",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "node2",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Node instance 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "influxdb",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "InfluxDB time-series",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "postgres",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "PostgreSQL",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "db2",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Database",
+      "description": "Database instance 2",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "websocket",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "WebSocket endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "swagger",
+      "categories": [
+        "documentation",
+        "api"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Web / API",
+      "description": "Swagger/OpenAPI docs",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "workers",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Compute / Workers",
+      "description": "Worker processes",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "openapi",
+      "categories": [
+        "documentation",
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "OpenAPI specification",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mssql",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "MS SQL Server",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "unified",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Server",
+      "description": "Unified gateway/cluster",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "soap",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "SOAP API endpoint",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "apigateway",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "API Gateway compound",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "postgresql",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "PostgreSQL (full)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mariadb",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "MariaDB",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "nats",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Message Queue",
+      "description": "NATS messaging",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "restapi",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "REST API",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "etcd",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "etcd key-value store",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "memcached",
+      "categories": [
+        "database"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Database",
+      "description": "Memcached",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "wsgateway",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Web / API",
+      "description": "WebSocket Gateway",
+      "ambiguous": false,
+      "priority": 18
+    }
+  ]
+}

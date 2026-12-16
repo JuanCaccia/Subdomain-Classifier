@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "name": "qualifiers",
+  "source": "qualifiers.txt",
+  "origin_file": "data/qualifiers-ranked.csv",
+  "entries": [
+    {
+      "term": "new",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "New",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "old",
+      "categories": [
+        "legacy"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Old",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "secure",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Security",
+      "description": "Secure",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "ssl",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Security",
+      "description": "SSL",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "core",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Core",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "intranet",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Intranet",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "pro",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Professional",
+      "ambiguous": true,
+      "priority": 8
+    },
+    {
+      "term": "public",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Public",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "v2",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Version",
+      "description": "Version 2",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "ext",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "External (abbrev)",
+      "ambiguous": true,
+      "priority": 8
+    },
+    {
+      "term": "v1",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Version",
+      "description": "Version 1",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "local",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Local",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "main",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Main",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "x",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Namespace",
+      "description": "Generic namespace",
+      "ambiguous": true,
+      "priority": 8
+    },
+    {
+      "term": "v4",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Version",
+      "description": "Version 4",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "free",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Free",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "private",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Private",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "default",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Default",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "global",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Global",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "master",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Master",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "dedicated",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Dedicated",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "wl",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Access",
+      "description": "Whitelist",
+      "ambiguous": true,
+      "priority": 8
+    },
+    {
+      "term": "primary",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Primary",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "external",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "External",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "open",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Access",
+      "description": "Open/public",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "v3",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Version",
+      "description": "Version 3",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "shared",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Shared",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "premium",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Premium",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "base",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Base",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "enterprise",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Enterprise",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "black",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Color",
+      "description": "Color-based naming",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "lite",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Lite",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "secondary",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Secondary",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "active",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Active",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "standard",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Tier",
+      "description": "Standard",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "regional",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Regional",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "inner",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Scope",
+      "description": "Inner",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "current",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "State",
+      "description": "Current",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "restricted",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Security",
+      "description": "Restricted",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "trusted",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Security",
+      "description": "Trusted",
+      "ambiguous": false,
+      "priority": 8
+    },
+    {
+      "term": "simplified",
+      "categories": [],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Variant",
+      "description": "Simplified version",
+      "ambiguous": false,
+      "priority": 8
+    }
+  ]
+}

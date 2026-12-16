@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "name": "cloud_platform",
+  "source": "cloud-platform.txt",
+  "origin_file": "data/cloud-platform-ranked.csv",
+  "entries": [
+    {
+      "term": "cloud",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Cloud Provider",
+      "description": "Cloud",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "aws",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "Amazon Web Services",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "k8s",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Kubernetes",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "gcp",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "Google Cloud Platform",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "cluster",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Cluster",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "registry",
+      "categories": [
+        "cicd",
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Container registry",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "docker",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Docker",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "azure",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "Microsoft Azure",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vault",
+      "categories": [
+        "security",
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "IaC / Config",
+      "description": "HashiCorp Vault",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "aks",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Azure AKS",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "eks",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "AWS EKS",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ingress",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Ingress controller",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "gke",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Google GKE",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ecs",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "AWS ECS",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "rancher",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Rancher",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ovh",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "OVH",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "container",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Container",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "kubernetes",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Kubernetes (full)",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "mesh",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Service Mesh",
+      "description": "Service mesh",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "pod",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Kubernetes pod",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "consul",
+      "categories": [
+        "cloud",
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "IaC / Config",
+      "description": "HashiCorp Consul",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "ansible",
+      "categories": [
+        "cloud",
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "IaC / Config",
+      "description": "Ansible",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "lambda",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Serverless",
+      "description": "AWS Lambda",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "hetzner",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "Hetzner",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "caas",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Platform",
+      "description": "Compliance as a Service",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "nomad",
+      "categories": [
+        "cloud",
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "IaC / Config",
+      "description": "HashiCorp Nomad",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "containers",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Containers",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "helm",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "Helm charts",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "puppet",
+      "categories": [
+        "cloud",
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "IaC / Config",
+      "description": "Puppet",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "openshift",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Kubernetes / Containers",
+      "description": "OpenShift",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "functions",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Serverless",
+      "description": "Cloud functions",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "linode",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "Linode",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "envoy",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Service Mesh",
+      "description": "Envoy proxy",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "terraform",
+      "categories": [
+        "cloud",
+        "infrastructure"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "IaC / Config",
+      "description": "Terraform",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "digitalocean",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "DigitalOcean",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "istio",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Service Mesh",
+      "description": "Istio",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "serverless",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "cloud",
+      "is_product": false,
+      "subcategory": "Serverless",
+      "description": "Serverless",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "vultr",
+      "categories": [
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Cloud Provider",
+      "description": "Vultr",
+      "ambiguous": false,
+      "priority": 18
+    },
+    {
+      "term": "codespace",
+      "categories": [
+        "development",
+        "cloud"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "GitHub",
+      "description": "GitHub Codespace",
+      "ambiguous": false,
+      "priority": 18
+    }
+  ]
+}

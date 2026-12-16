@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "name": "protocols",
+  "source": "protocols.txt",
+  "origin_file": "data/protocols-discovery-ranked.csv",
+  "entries": [
+    {
+      "term": "cpanel",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Hosting Panel",
+      "description": "cPanel",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "webdisk",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Hosting Panel",
+      "description": "cPanel WebDisk",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "cpcalendars",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Hosting Panel",
+      "description": "cPanel Calendars",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "cpcontacts",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Hosting Panel",
+      "description": "cPanel Contacts",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "autodiscover",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Exchange autodiscovery",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "sitemap",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "SEO / Discovery",
+      "description": "Sitemap",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "sitemaps",
+      "categories": [
+        "static_content"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "SEO / Discovery",
+      "description": "Sitemaps",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "hostmaster",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "Hostmaster",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "random",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "Random/test entry",
+      "ambiguous": true,
+      "priority": 16
+    },
+    {
+      "term": "whm",
+      "categories": [
+        "administration"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "Hosting Panel",
+      "description": "WebHost Manager",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "autoconfig",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Mail autoconfig",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "owa",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Outlook Web Access",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "secure",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Certificate / Security",
+      "description": "Secure endpoint",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "localhost",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "Localhost",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "wildcard",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "Wildcard entry",
+      "ambiguous": true,
+      "priority": 16
+    },
+    {
+      "term": "ptr",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "PTR record",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "ipv6",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "IPv6 record",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "ipv4",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "IPv4 record",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "mta-sts",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Email Standards",
+      "description": "MTA Strict Transport Security",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "exchange",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Exchange server",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "ssl",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Certificate / Security",
+      "description": "SSL endpoint",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "ad",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "Active Directory",
+      "ambiguous": true,
+      "priority": 16
+    },
+    {
+      "term": "outlook",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "product",
+      "is_product": true,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Outlook",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "lyncdiscover",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Lync/Skype discovery",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "fix",
+      "categories": [
+        "payments"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Finance",
+      "description": "FIX protocol",
+      "ambiguous": true,
+      "priority": 16
+    },
+    {
+      "term": "cert",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Certificate / Security",
+      "description": "Certificate",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "ldap",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "LDAP directory",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "radius",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "RADIUS auth",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "tls",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Certificate / Security",
+      "description": "TLS endpoint",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "msoid",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Microsoft Online ID",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "gql",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "API",
+      "description": "GraphQL abbreviation",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "enterpriseregistration",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Azure AD device registration",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "enterpriseenrollment",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "MS Exchange / Autodiscovery",
+      "description": "Azure AD device enrollment",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "dmarc",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Email Standards",
+      "description": "DMARC record",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "pki",
+      "categories": [
+        "security"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Certificate / Security",
+      "description": "PKI infrastructure",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "scim",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Auth",
+      "description": "SCIM provisioning",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "spf",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Email Standards",
+      "description": "SPF record",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "sse",
+      "categories": [
+        "api"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Streaming",
+      "description": "Server-Sent Events",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "kerberos",
+      "categories": [
+        "authentication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Network Discovery",
+      "description": "Kerberos auth",
+      "ambiguous": false,
+      "priority": 16
+    },
+    {
+      "term": "dkim",
+      "categories": [
+        "communication"
+      ],
+      "semantic_role": "protocol",
+      "is_product": false,
+      "subcategory": "Email Standards",
+      "description": "DKIM record",
+      "ambiguous": false,
+      "priority": 16
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "schema_version": 1,
+  "name": "environments",
+  "source": "environments.txt",
+  "origin_file": "data/environments-ranked.csv",
+  "entries": [
+    {
+      "term": "dev",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Development environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "staging",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Staging",
+      "description": "Staging environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "test",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Testing",
+      "description": "Test environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "demo",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Demo environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "prod",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Production",
+      "description": "Production environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "old",
+      "categories": [
+        "legacy"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Old/deprecated environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "beta",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Beta release",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "uat",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "UAT",
+      "description": "User acceptance testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "qa",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "QA",
+      "description": "Quality assurance",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "ci",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "Continuous integration",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "backup",
+      "categories": [
+        "storage",
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Backup environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "production",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Production",
+      "description": "Production environment (full)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "stage",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Staging",
+      "description": "Stage environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "sandbox",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Sandbox environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "preview",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Preview environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "temp",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Temporary environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "preprod",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Pre-Production",
+      "description": "Pre-production environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "alpha",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Alpha release",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "stg",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Staging",
+      "description": "Staging (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "development",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Development environment (full)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "internal",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Internal environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "int",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "Integration environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "integration",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "Integration environment (full)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "live",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Production",
+      "description": "Live/production environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "intranet",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Intranet environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "hotfix",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Hotfix environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "poc",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Proof of concept",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "testing",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Testing",
+      "description": "Testing environment (full)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "corp",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Corporate environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "st",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Staging",
+      "description": "Staging",
+      "ambiguous": true,
+      "priority": 15
+    },
+    {
+      "term": "lab",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Lab environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "prd",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Production",
+      "description": "Production (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "edu",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Training",
+      "description": "Education environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "feature",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Feature branch environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "pre",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Pre-Prod",
+      "description": "Pre-Prod",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "private",
+      "categories": [
+        "internal"
+      ],
+      "semantic_role": "scope",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Private environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "edge",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "role",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Edge/bleeding-edge release",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "develop",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Development branch/env",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "training",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Training",
+      "description": "Training environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "archive",
+      "categories": [
+        "legacy"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Archive environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "stag",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Staging",
+      "description": "Staging (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "learn",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Training",
+      "description": "Learning environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "academy",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Training",
+      "description": "Academy environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "dr",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Disaster recovery",
+      "ambiguous": true,
+      "priority": 15
+    },
+    {
+      "term": "next",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Next version",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "tst",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Testing",
+      "description": "Test (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "e2e",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "End-to-end testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "build",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Build environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "np",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Non-Production Markers",
+      "description": "Non-production (abbrev)",
+      "ambiguous": true,
+      "priority": 15
+    },
+    {
+      "term": "nonprod",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Non-Production Markers",
+      "description": "Non-production",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "legacy",
+      "categories": [
+        "legacy"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Legacy environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "rc",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Release candidate",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "blue",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Deployment Strategy",
+      "description": "Blue deployment (blue/green)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "release",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Release environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "green",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Deployment Strategy",
+      "description": "Green deployment (blue/green)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "cd",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "Continuous deployment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "tmp",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Temporary environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "acceptance",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "UAT",
+      "description": "Acceptance testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "sit",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Integration",
+      "description": "System integration testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "load",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Performance Testing",
+      "description": "Load testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "feat",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Feature (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "trial",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Trial environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "sample",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Sample environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "mirror",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Mirror environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "testnet",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Blockchain Networks",
+      "description": "Test network",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "tests",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Testing",
+      "description": "Tests environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "stable",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Stable release",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "canary",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Deployment Strategy",
+      "description": "Canary deployment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "perf",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Performance Testing",
+      "description": "Performance testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "qc",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "QA",
+      "description": "Quality control",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "latest",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Latest build",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "mainnet",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Blockchain Networks",
+      "description": "Main network",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "quality",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "QA",
+      "description": "Quality environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "patch",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Patch environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "snapshot",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Snapshot build",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "showcase",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Showcase environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "performance",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Performance Testing",
+      "description": "Performance testing (full)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "secondary",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Secondary environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "prototype",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Demo & Preview",
+      "description": "Prototype environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "non-prod",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Non-Production Markers",
+      "description": "Non-production (hyphenated)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "standby",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Standby environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "dark",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Deployment Strategy",
+      "description": "Dark launch",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "failover",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Failover environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "pre-prod",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Pre-Production",
+      "description": "Pre-production (hyphenated)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "nightly",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Release & Versioning",
+      "description": "Nightly build",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "uat2",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "UAT",
+      "description": "UAT instance 2",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "tutorial",
+      "categories": [
+        "documentation"
+      ],
+      "semantic_role": "function",
+      "is_product": false,
+      "subcategory": "Training",
+      "description": "Tutorial environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "devnet",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Development network",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "uat1",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "UAT",
+      "description": "UAT instance 1",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "stress",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Performance Testing",
+      "description": "Stress testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "preproduction",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Pre-Production",
+      "description": "Pre-production (full)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "qat",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "QA",
+      "description": "QA testing",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "replica",
+      "categories": [
+        "infrastructure"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Disaster Recovery",
+      "description": "Replica environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "loadtest",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Performance Testing",
+      "description": "Load test environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "pprd",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Pre-Production",
+      "description": "Pre-production (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "experiment",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Temporary & Feature",
+      "description": "Experiment environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "benchmark",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Performance Testing",
+      "description": "Benchmark environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "devl",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Development (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "nonprd",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Non-Production Markers",
+      "description": "Non-production (abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "pre-production",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Pre-Production",
+      "description": "Pre-production (full hyphenated)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "non-prd",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Non-Production Markers",
+      "description": "Non-production (hyphenated abbrev)",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "dprd",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Production",
+      "description": "Dedicated production",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "rollout",
+      "categories": [
+        "cicd"
+      ],
+      "semantic_role": "cicd",
+      "is_product": false,
+      "subcategory": "Deployment Strategy",
+      "description": "Rollout environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "signet",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Blockchain Networks",
+      "description": "Signature-based test network",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "ddev",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Development",
+      "description": "Dedicated development",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "deprecated",
+      "categories": [
+        "legacy"
+      ],
+      "semantic_role": "qualifier",
+      "is_product": false,
+      "subcategory": "Internal & Legacy",
+      "description": "Deprecated environment",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "dstg",
+      "categories": [
+        "development"
+      ],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Staging",
+      "description": "Dedicated staging",
+      "ambiguous": false,
+      "priority": 15
+    },
+    {
+      "term": "bprod",
+      "categories": [],
+      "semantic_role": "environment",
+      "is_product": false,
+      "subcategory": "Production",
+      "description": "Production",
+      "ambiguous": false,
+      "priority": 15
+    }
+  ]
+}

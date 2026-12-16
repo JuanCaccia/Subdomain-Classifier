@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "description": "Short or polysemous terms whose standalone appearance reduces heuristic confidence and flags manual review.",
+  "ambiguous_terms": {
+    "m": "Single-letter token; often mobile, sometimes shorthand or identifier.",
+    "ad": "Could mean Active Directory, advertising, or country code Andorra.",
+    "be": "Could mean backend or Belgium country code.",
+    "fe": "Could mean frontend or arbitrary abbreviation.",
+    "st": "Could mean staging, street, or state abbreviation.",
+    "dr": "Could mean disaster recovery or arbitrary prefix.",
+    "cd": "Could mean continuous deployment or generic abbreviation.",
+    "cs": "Could mean customer support, computer science, or Czech language.",
+    "my": "Could mean user portal ('my account') or Malaysia country code.",
+    "go": "Generic short redirect/app token.",
+    "get": "Generic English verb / HTTP method.",
+    "box": "Generic container/host term.",
+    "hub": "Generic hub term; function unclear without additional signals.",
+    "core": "Generic tier/architecture modifier.",
+    "link": "Could mean URL shortener, integration, or generic web page.",
+    "pop": "Could mean POP3 mail or datacenter Point of Presence."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "description": "Extensible semantic category catalog for subdomain classification.",
+  "categories": {
+    "authentication": {
+      "kind": "functional",
+      "description": "Identity, SSO, OAuth, SAML, login, directory, and access control services."
+    },
+    "api": {
+      "kind": "functional",
+      "description": "Programmatic interfaces, REST/GraphQL/gRPC endpoints, and API gateways."
+    },
+    "code_repository": {
+      "kind": "functional",
+      "description": "Source code hosting, Git/SVN servers, and code collaboration platforms."
+    },
+    "cicd": {
+      "kind": "functional",
+      "description": "Continuous integration, build pipelines, deployment automation, and artifact registries."
+    },
+    "development": {
+      "kind": "environment",
+      "description": "Non-production environments such as dev, staging, QA, UAT, sandbox, preview, or testing."
+    },
+    "administration": {
+      "kind": "functional",
+      "description": "Admin consoles, management panels, hosting control panels, and operational portals."
+    },
+    "monitoring": {
+      "kind": "functional",
+      "description": "Observability, metrics, logging, tracing, alerting, and status dashboards."
+    },
+    "infrastructure": {
+      "kind": "functional",
+      "description": "Core network, DNS, proxies, load balancers, queues, compute nodes, and virtualization."
+    },
+    "database": {
+      "kind": "functional",
+      "description": "Relational, NoSQL, cache, search, and database administration endpoints."
+    },
+    "storage": {
+      "kind": "functional",
+      "description": "Object storage, file shares, backup repositories, and cloud drive platforms."
+    },
+    "cloud": {
+      "kind": "functional",
+      "description": "Cloud provider infrastructure, container orchestration, Kubernetes, and PaaS platforms."
+    },
+    "documentation": {
+      "kind": "functional",
+      "description": "Wikis, developer docs, API specs, knowledge bases, and manuals."
+    },
+    "communication": {
+      "kind": "functional",
+      "description": "Email, webmail, chat, messaging, video conferencing, and collaboration services."
+    },
+    "business_application": {
+      "kind": "functional",
+      "description": "ERP, CRM, ITSM, HR, project management, CMS, and internal/external business apps."
+    },
+    "customer_portal": {
+      "kind": "functional",
+      "description": "Customer, client, partner, account, support, and self-service portals."
+    },
+    "analytics": {
+      "kind": "functional",
+      "description": "Business intelligence, data warehousing, telemetry, reporting, and ML/data science."
+    },
+    "payments": {
+      "kind": "functional",
+      "description": "Checkout, billing, invoicing, payment gateways, and e-commerce transaction systems."
+    },
+    "security": {
+      "kind": "functional",
+      "description": "VPN, zero-trust, WAF, firewalls, secret vaults, PKI, scanners, and security tooling."
+    },
+    "legacy": {
+      "kind": "modifier",
+      "description": "Deprecated, old, archived, or previous-generation hosts and services."
+    },
+    "mobile": {
+      "kind": "functional",
+      "description": "Mobile-specific web portals, APIs, and push/app backend endpoints."
+    },
+    "static_content": {
+      "kind": "functional",
+      "description": "CDNs, media, images, assets, downloads, and static file delivery endpoints."
+    },
+    "internal": {
+      "kind": "scope",
+      "description": "Internal, intranet, private, corporate-only, or restricted-scope hosts."
+    },
+    "unknown_function": {
+      "kind": "fallback",
+      "description": "Host has recognized scope/environment/qualifier signals but no identified functional role."
+    },
+    "unknown": {
+      "kind": "fallback",
+      "description": "Host could not be mapped to any known semantic category."
+    }
+  }
+}
