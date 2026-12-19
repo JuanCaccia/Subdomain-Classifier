@@ -15,8 +15,12 @@ from subdomain_classifier.dictionaries import (
     resolve_default_dictionaries_dir,
     validate_dictionaries,
 )
-from subdomain_classifier.input import load_hostnames_from_file, load_hostnames_from_stream
-from subdomain_classifier.models import ClassificationResult
+from subdomain_classifier.input import (
+    load_hostnames_from_file,
+    load_hostnames_from_stream,
+    merge_hostname_inputs,
+)
+from subdomain_classifier.models import ClassificationResult, HostnameInput, InvalidInputRecord
 from subdomain_classifier.output import write_results_file, write_results_stream
 from subdomain_classifier.stats import (
     compute_stats,
@@ -66,20 +70,60 @@ def _cmd_classify(args: argparse.Namespace) -> int:
     registry = DictionaryRegistry.load(dict_dir)
     classifier = SubdomainClassifier(registry=registry, base_domains=args.base_domain)
 
-    if args.input and args.input != "-":
-        input_path = Path(args.input)
-        if not input_path.is_file():
-            print(f"Error: input file not found: {input_path}", file=sys.stderr)
-            return 2
-        records, invalids = load_hostnames_from_file(input_path, input_format=args.input_format)
-    else:
-        if sys.stdin.isatty() and not args.input:
+    primary_sources: list[str] = args.input or []
+    enrich_sources: list[str] = args.enrich or []
+    url_sources: list[str] = args.urls or []
+
+    primary_batches: list[list[HostnameInput]] = []
+    enrichment_batches: list[list[HostnameInput]] = []
+    invalids: list[InvalidInputRecord] = []
+
+    if primary_sources:
+        for src in primary_sources:
+            if src == "-":
+                batch, inv = load_hostnames_from_stream(sys.stdin, input_format=args.input_format)
+            else:
+                input_path = Path(src)
+                if not input_path.is_file():
+                    print(f"Error: input file not found: {input_path}", file=sys.stderr)
+                    return 2
+                batch, inv = load_hostnames_from_file(input_path, input_format=args.input_format)
+            primary_batches.append(batch)
+            invalids.extend(inv)
+    elif not enrich_sources and not url_sources:
+        if sys.stdin.isatty():
             print(
                 "Error: no input file provided and stdin is empty. Pass -i <file> or pipe data via stdin.",
                 file=sys.stderr,
             )
             return 2
-        records, invalids = load_hostnames_from_stream(sys.stdin, input_format=args.input_format)
+        batch, inv = load_hostnames_from_stream(sys.stdin, input_format=args.input_format)
+        primary_batches.append(batch)
+        invalids.extend(inv)
+
+    for src in enrich_sources:
+        enrich_path = Path(src)
+        if not enrich_path.is_file():
+            print(f"Error: enrichment file not found: {enrich_path}", file=sys.stderr)
+            return 2
+        batch, inv = load_hostnames_from_file(enrich_path, input_format="auto")
+        enrichment_batches.append(batch)
+        invalids.extend(inv)
+
+    for src in url_sources:
+        url_path = Path(src)
+        if not url_path.is_file():
+            print(f"Error: URL file not found: {url_path}", file=sys.stderr)
+            return 2
+        batch, inv = load_hostnames_from_file(url_path, input_format="urls")
+        enrichment_batches.append(batch)
+        invalids.extend(inv)
+
+    records = merge_hostname_inputs(
+        primary_batches=primary_batches,
+        enrichment_batches=enrichment_batches,
+        enrich_only_existing=not args.include_enrich_hosts,
+    )
 
     results = classifier.classify_many(records)
     results = _filter_results(
@@ -227,7 +271,24 @@ def build_parser() -> argparse.ArgumentParser:
     p_classify.add_argument(
         "-i",
         "--input",
-        help="Input file path (.txt, .json, .jsonl, .csv) or '-' for stdin (default: stdin).",
+        action="append",
+        help="Input file path (.txt, .json, .jsonl, .csv) or '-' for stdin (repeatable; multiple files are merged by hostname).",
+    )
+    p_classify.add_argument(
+        "-e",
+        "--enrich",
+        action="append",
+        help="Additional recon signal file (.jsonl, .json, .csv; e.g., httpx, naabu, ffuf, arjun) merged by hostname (repeatable).",
+    )
+    p_classify.add_argument(
+        "--urls",
+        action="append",
+        help="Plain-text URL list (e.g., katana, waybackurls, gau) parsed offline to extract endpoints per hostname (repeatable).",
+    )
+    p_classify.add_argument(
+        "--include-enrich-hosts",
+        action="store_true",
+        help="Also emit hostnames found only in --enrich/--urls files (by default, when -i is given, --enrich/--urls only enrich primary hosts).",
     )
     p_classify.add_argument(
         "-o",
@@ -242,9 +303,9 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_classify.add_argument(
         "--input-format",
-        choices=["auto", "txt", "json", "jsonl", "csv"],
+        choices=["auto", "txt", "json", "jsonl", "csv", "urls"],
         default="auto",
-        help="Input format (default: auto-detect).",
+        help="Input format for -i/stdin (default: auto-detect).",
     )
     p_classify.add_argument(
         "--show-unknown",

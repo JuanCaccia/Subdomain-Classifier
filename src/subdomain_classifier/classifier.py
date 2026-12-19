@@ -410,59 +410,172 @@ class SubdomainClassifier:
                         )
                     )
 
-        # 3. Detected technologies
+        # 3. Detected technologies (normalize version suffixes like "IIS:8.5" or "Grafana:10.2")
+        seen_tech_ev: set[tuple[str, str]] = set()
         for tech in signals.technologies:
             tech_lower = tech.strip().lower()
+            tech_base = re.split(r"[:/]", tech_lower, maxsplit=1)[0].strip()
+            candidates_to_check = [tech_lower]
+            if tech_base and tech_base != tech_lower:
+                candidates_to_check.append(tech_base)
+
             matched_tech = False
             for kw_rule in rules.technology_rules:
-                if kw_rule.keyword == tech_lower or re.search(
-                    rf"(?<![a-z0-9]){re.escape(kw_rule.keyword)}(?![a-z0-9])", tech_lower
+                if any(
+                    kw_rule.keyword == cand
+                    or re.search(rf"(?<![a-z0-9]){re.escape(kw_rule.keyword)}(?![a-z0-9])", cand)
+                    for cand in candidates_to_check
                 ):
-                    categories_set.add(kw_rule.category)
-                    rules_applied.append("enrichment_technologies")
-                    evidence.append(
-                        Evidence(
-                            type="external_signal",
-                            value=tech,
-                            category=kw_rule.category,
-                            source="enrichment:technologies",
-                            rule=f"tech:{kw_rule.label}",
-                            is_product=kw_rule.is_product,
-                        )
-                    )
-                    matched_tech = True
-            if not matched_tech:
-                # Fallback to exact product dictionary match for detected technology names
-                for entry in self.registry.lookup(tech_lower):
-                    if entry.is_product and entry.categories:
-                        for cat in entry.categories:
-                            categories_set.add(cat)
-                            rules_applied.append("enrichment_technologies")
-                            evidence.append(
-                                Evidence(
-                                    type="external_signal",
-                                    value=tech,
-                                    category=cat,
-                                    source="enrichment:technologies",
-                                    rule=f"tech_product:{entry.term}",
-                                    is_product=True,
-                                )
+                    key = (kw_rule.label, kw_rule.category)
+                    if key not in seen_tech_ev:
+                        seen_tech_ev.add(key)
+                        categories_set.add(kw_rule.category)
+                        rules_applied.append("enrichment_technologies")
+                        evidence.append(
+                            Evidence(
+                                type="external_signal",
+                                value=tech,
+                                category=kw_rule.category,
+                                source="enrichment:technologies",
+                                rule=f"tech:{kw_rule.label}",
+                                is_product=kw_rule.is_product,
                             )
+                        )
+                    matched_tech = True
+
+            if not matched_tech:
+                # Fallback to product dictionary lookup using base technology name without version
+                lookup_keys = [tech_base]
+                compact = tech_base.replace(" ", "")
+                if compact and compact != tech_base:
+                    lookup_keys.append(compact)
+                for lkey in lookup_keys:
+                    matched_entry = False
+                    for entry in self.registry.lookup(lkey):
+                        if entry.is_product and entry.categories:
+                            for cat in entry.categories:
+                                key = (entry.term, cat)
+                                if key not in seen_tech_ev:
+                                    seen_tech_ev.add(key)
+                                    categories_set.add(cat)
+                                    rules_applied.append("enrichment_technologies")
+                                    evidence.append(
+                                        Evidence(
+                                            type="external_signal",
+                                            value=tech,
+                                            category=cat,
+                                            source="enrichment:technologies",
+                                            rule=f"tech_product:{entry.term}",
+                                            is_product=True,
+                                        )
+                                    )
+                            matched_entry = True
+                            break
+                    if matched_entry:
                         break
 
-        # 4. Known endpoints
+        # 4. Webserver banner (httpx `webserver`)
+        if signals.webserver:
+            ws_lower = signals.webserver.lower()
+            ws_base = re.split(r"[:/\s]", ws_lower, maxsplit=1)[0].strip()
+            seen_ws: set[tuple[str, str]] = set()
+            for kw_rule in rules.webserver_rules:
+                if kw_rule.keyword == ws_base or re.search(
+                    rf"(?<![a-z0-9]){re.escape(kw_rule.keyword)}(?![a-z0-9])", ws_lower
+                ):
+                    key = (kw_rule.label, kw_rule.category)
+                    if key not in seen_ws:
+                        seen_ws.add(key)
+                        categories_set.add(kw_rule.category)
+                        rules_applied.append("enrichment_webserver")
+                        evidence.append(
+                            Evidence(
+                                type="external_signal",
+                                value=signals.webserver,
+                                category=kw_rule.category,
+                                source="enrichment:webserver",
+                                rule=f"webserver:{kw_rule.label}",
+                                is_product=kw_rule.is_product,
+                            )
+                        )
+
+        # 5. CDN provider (httpx `cdn_name` / `cdn_type`)
+        if signals.cdn:
+            cdn_lower = signals.cdn.lower()
+            seen_cdn: set[tuple[str, str]] = set()
+            for kw_rule in rules.cdn_rules:
+                if kw_rule.keyword == cdn_lower or re.search(
+                    rf"(?<![a-z0-9]){re.escape(kw_rule.keyword)}(?![a-z0-9])", cdn_lower
+                ):
+                    key = (kw_rule.label, kw_rule.category)
+                    if key not in seen_cdn:
+                        seen_cdn.add(key)
+                        categories_set.add(kw_rule.category)
+                        rules_applied.append("enrichment_cdn")
+                        evidence.append(
+                            Evidence(
+                                type="external_signal",
+                                value=signals.cdn,
+                                category=kw_rule.category,
+                                source="enrichment:cdn",
+                                rule=f"cdn:{kw_rule.label}",
+                                is_product=kw_rule.is_product,
+                            )
+                        )
+
+        # 6. Open TCP ports (naabu `ports.jsonl`, httpx `port`)
+        for port in signals.ports:
+            port_rule = rules.port_rules.get(port)
+            if port_rule is not None:
+                categories_set.add(port_rule.category)
+                rules_applied.append("enrichment_ports")
+                evidence.append(
+                    Evidence(
+                        type="external_signal",
+                        value=str(port),
+                        category=port_rule.category,
+                        source="enrichment:ports",
+                        rule=f"port:{port_rule.label}",
+                        detail=f"Service port {port} ({port_rule.label})",
+                        is_product=port_rule.is_product,
+                    )
+                )
+            elif port not in {80, 443}:
+                rules_applied.append("non_standard_port_exposed")
+                evidence.append(
+                    Evidence(
+                        type="context_match",
+                        value=str(port),
+                        category=None,
+                        source="enrichment:ports",
+                        rule="non_standard_port_exposed",
+                        detail=f"Non-standard open port {port}",
+                    )
+                )
+
+        # 7. Known endpoints (deduplicated per rule/category for large crawl/history lists)
+        ep_hits: dict[tuple[str, str], list[str]] = {}
         for endpoint in signals.endpoints:
             ep = endpoint.strip()
             for ep_rule in rules.endpoint_rules:
                 if ep_rule.pattern.search(ep):
-                    categories_set.add(ep_rule.category)
-                    rules_applied.append("enrichment_endpoints")
-                    evidence.append(
-                        Evidence(
-                            type="external_signal",
-                            value=ep,
-                            category=ep_rule.category,
-                            source="enrichment:endpoints",
-                            rule=f"endpoint:{ep_rule.label}",
-                        )
-                    )
+                    ep_hits.setdefault((ep_rule.label, ep_rule.category), []).append(ep)
+
+        for (label, category), matched_paths in ep_hits.items():
+            categories_set.add(category)
+            rules_applied.append("enrichment_endpoints")
+            detail = (
+                f"Matched {len(matched_paths)} distinct endpoint(s)"
+                if len(matched_paths) > 1
+                else None
+            )
+            evidence.append(
+                Evidence(
+                    type="external_signal",
+                    value=matched_paths[0],
+                    category=category,
+                    source="enrichment:endpoints",
+                    rule=f"endpoint:{label}",
+                    detail=detail,
+                )
+            )

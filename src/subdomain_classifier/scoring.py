@@ -57,7 +57,14 @@ def evaluate_score(
 
     # Determine assessment level (strictly never VULNERABILITY_CONFIRMED)
     has_app_confirmation_signal = any(
-        ev.source in {"enrichment:http_title", "enrichment:technologies", "enrichment:endpoints"}
+        ev.source
+        in {
+            "enrichment:http_title",
+            "enrichment:technologies",
+            "enrichment:endpoints",
+            "enrichment:webserver",
+            "enrichment:ports",
+        }
         for ev in external_signals
     )
     if has_app_confirmation_signal:

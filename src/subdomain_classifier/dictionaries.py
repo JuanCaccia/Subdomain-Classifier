@@ -35,6 +35,16 @@ class KeywordRule:
     is_product: bool = False
 
 
+@dataclass(frozen=True)
+class PortRule:
+    """Declarative rule mapping a well-known TCP service port to a semantic category."""
+
+    port: int
+    category: str
+    label: str
+    is_product: bool = False
+
+
 @dataclass
 class EnrichmentRuleSet:
     """Declarative rules for matching optional passive signals."""
@@ -42,6 +52,9 @@ class EnrichmentRuleSet:
     cname_rules: list[CompiledPatternRule] = field(default_factory=list)
     http_title_rules: list[KeywordRule] = field(default_factory=list)
     technology_rules: list[KeywordRule] = field(default_factory=list)
+    webserver_rules: list[KeywordRule] = field(default_factory=list)
+    cdn_rules: list[KeywordRule] = field(default_factory=list)
+    port_rules: dict[int, PortRule] = field(default_factory=dict)
     endpoint_rules: list[CompiledPatternRule] = field(default_factory=list)
 
 
@@ -302,6 +315,33 @@ def _load_enrichment_rules(path: Path) -> EnrichmentRuleSet:
         )
         for item in data.get("technology_keywords", [])
     ]
+    webserver_rules = [
+        KeywordRule(
+            keyword=str(item["keyword"]).lower(),
+            category=str(item["category"]),
+            label=str(item.get("label", item["keyword"])),
+            is_product=bool(item.get("is_product", False)),
+        )
+        for item in data.get("webserver_keywords", [])
+    ]
+    cdn_rules = [
+        KeywordRule(
+            keyword=str(item["keyword"]).lower(),
+            category=str(item["category"]),
+            label=str(item.get("label", item["keyword"])),
+            is_product=bool(item.get("is_product", False)),
+        )
+        for item in data.get("cdn_keywords", [])
+    ]
+    port_rules: dict[int, PortRule] = {}
+    for item in data.get("port_rules", []):
+        port_num = int(item["port"])
+        port_rules[port_num] = PortRule(
+            port=port_num,
+            category=str(item["category"]),
+            label=str(item.get("label", str(port_num))),
+            is_product=bool(item.get("is_product", False)),
+        )
     endpoint_rules = [
         CompiledPatternRule(
             pattern=re.compile(item["pattern"], re.IGNORECASE),
@@ -316,6 +356,9 @@ def _load_enrichment_rules(path: Path) -> EnrichmentRuleSet:
         cname_rules=cname_rules,
         http_title_rules=http_title_rules,
         technology_rules=tech_rules,
+        webserver_rules=webserver_rules,
+        cdn_rules=cdn_rules,
+        port_rules=port_rules,
         endpoint_rules=endpoint_rules,
     )
 
@@ -373,13 +416,32 @@ def validate_dictionaries(dictionaries_dir: Path | None = None) -> ValidationRep
                         re.compile(item["pattern"])
                     except (KeyError, re.error) as exc:
                         errors.append(f"enrichment_rules.json:{section}[{idx}] invalid regex: {exc}")
-            for section in ("http_title_keywords", "technology_keywords"):
+            for section in (
+                "http_title_keywords",
+                "technology_keywords",
+                "webserver_keywords",
+                "cdn_keywords",
+            ):
                 for idx, item in enumerate(edata.get(section, [])):
                     cat = item.get("category")
                     if categories and cat not in categories:
                         errors.append(f"enrichment_rules.json:{section}[{idx}] references unknown category '{cat}'.")
                     if not str(item.get("keyword", "")).strip():
                         errors.append(f"enrichment_rules.json:{section}[{idx}] has empty keyword.")
+            seen_ports: set[int] = set()
+            for idx, item in enumerate(edata.get("port_rules", [])):
+                cat = item.get("category")
+                if categories and cat not in categories:
+                    errors.append(f"enrichment_rules.json:port_rules[{idx}] references unknown category '{cat}'.")
+                try:
+                    pnum = int(item["port"])
+                    if not (1 <= pnum <= 65535):
+                        errors.append(f"enrichment_rules.json:port_rules[{idx}] port out of range: {pnum}.")
+                    elif pnum in seen_ports:
+                        errors.append(f"enrichment_rules.json:port_rules[{idx}] duplicate port: {pnum}.")
+                    seen_ports.add(pnum)
+                except (KeyError, TypeError, ValueError):
+                    errors.append(f"enrichment_rules.json:port_rules[{idx}] invalid port value.")
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"Failed to parse {enrich_path}: {exc}")
 

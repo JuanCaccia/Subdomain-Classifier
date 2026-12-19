@@ -1,4 +1,4 @@
-"""Read-only input parsing, RFC-style hostname validation, and deduplication."""
+"""Read-only input parsing, RFC-style hostname validation, URL extraction, and deduplication."""
 
 from __future__ import annotations
 
@@ -7,13 +7,15 @@ import io
 import json
 import re
 from pathlib import Path
-from typing import Any, TextIO
+from typing import Any, Iterable, TextIO
+from urllib.parse import urlsplit
 
 from subdomain_classifier.models import EnrichmentSignals, HostnameInput, InvalidInputRecord
 
 _IPV4_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
 _LABEL_RE = re.compile(r"^[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?$")
 _TLD_RE = re.compile(r"^(?:[a-z]{2,63}|xn--[a-z0-9-]{2,59})$")
+_HOST_PORT_RE = re.compile(r"^([^:/\s]+):(\d{1,5})$")
 
 _HOSTNAME_KEYS = ("hostname", "host", "subdomain", "domain", "name", "fqdn")
 
@@ -64,6 +66,85 @@ def validate_hostname(raw: str) -> tuple[str | None, str | None]:
     return normalized, None
 
 
+def _parse_port_int(value: Any) -> int | None:
+    if value is None or value == "":
+        return None
+    try:
+        port = int(str(value).strip())
+    except (ValueError, TypeError):
+        return None
+    return port if 1 <= port <= 65535 else None
+
+
+def _parse_ports(value: Any) -> list[int]:
+    if value is None or value == "":
+        return []
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        p = _parse_port_int(int(value))
+        return [p] if p is not None else []
+    if isinstance(value, str):
+        stripped = value.strip()
+        if not stripped:
+            return []
+        if stripped.startswith("[") and stripped.endswith("]"):
+            try:
+                parsed = json.loads(stripped)
+                if isinstance(parsed, list):
+                    return _parse_ports(parsed)
+            except json.JSONDecodeError:
+                pass
+        parts = re.split(r"[;,\s]+", stripped)
+        out: list[int] = []
+        for part in parts:
+            p = _parse_port_int(part)
+            if p is not None and p not in out:
+                out.append(p)
+        return out
+    if isinstance(value, list):
+        out = []
+        for item in value:
+            p = _parse_port_int(item)
+            if p is not None and p not in out:
+                out.append(p)
+        return out
+    return []
+
+
+def _extract_host_and_port(raw: str) -> tuple[str, int | None]:
+    """Split ``host:port`` from structured tool outputs (e.g., httpx) while keeping host intact."""
+    stripped = raw.strip()
+    m = _HOST_PORT_RE.match(stripped)
+    if m:
+        port = _parse_port_int(m.group(2))
+        if port is not None:
+            return m.group(1), port
+    return stripped, None
+
+
+def _parse_url_parts(raw_url: str) -> tuple[str | None, int | None, str | None]:
+    """Parse an HTTP(S) URL completely offline into ``(hostname, port, normalized_path)``."""
+    value = raw_url.strip()
+    if not value or "://" not in value:
+        return None, None, None
+    try:
+        parts = urlsplit(value)
+    except ValueError:
+        return None, None, None
+    host = parts.hostname
+    if not host:
+        return None, None, None
+    try:
+        port = parts.port
+    except ValueError:
+        port = None
+    path = parts.path.strip()
+    if path in {"", "/"}:
+        endpoint = None
+    else:
+        endpoint = path if path.startswith("/") else f"/{path}"
+    return host, port, endpoint
+
+
 def _as_str_list(value: Any) -> list[str]:
     if value is None:
         return []
@@ -87,7 +168,7 @@ def _as_str_list(value: Any) -> list[str]:
 
 
 def _as_optional_int(value: Any) -> int | None:
-    if value is None or value == "":
+    if value is None or value == "" or isinstance(value, bool):
         return None
     try:
         return int(value)
@@ -95,32 +176,83 @@ def _as_optional_int(value: Any) -> int | None:
         return None
 
 
-def _parse_signals(obj: dict[str, Any], used_hostname_key: str) -> EnrichmentSignals:
+def _parse_signals(
+    obj: dict[str, Any],
+    used_hostname_key: str | None,
+    extra_ports: list[int] | None = None,
+    extra_endpoints: list[str] | None = None,
+) -> EnrichmentSignals:
     known_keys = {
-        used_hostname_key,
         "cname",
         "cnames",
         "http_status",
         "status_code",
+        "status",
         "http_title",
         "title",
         "technologies",
         "tech",
         "endpoints",
         "paths",
+        "port",
+        "ports",
+        "webserver",
+        "cdn_name",
+        "cdn",
+        "dns_status",
     }
+    if used_hostname_key:
+        known_keys.add(used_hostname_key)
+
     cname = _as_str_list(obj.get("cname") if "cname" in obj else obj.get("cnames"))
-    http_status = _as_optional_int(
-        obj.get("http_status") if "http_status" in obj else obj.get("status_code")
+
+    # Distinguish numeric HTTP status codes from DNS textual status codes (e.g. dnsx "NOERROR")
+    raw_status = (
+        obj.get("http_status")
+        if "http_status" in obj
+        else obj.get("status_code")
+        if "status_code" in obj
+        else obj.get("status")
     )
+    http_status = _as_optional_int(raw_status)
+    dns_status: str | None = None
+    if obj.get("dns_status"):
+        dns_status = str(obj["dns_status"]).strip() or None
+    elif http_status is None and isinstance(raw_status, str) and raw_status.strip():
+        dns_status = raw_status.strip()
+
     raw_title = obj.get("http_title") if "http_title" in obj else obj.get("title")
     http_title = str(raw_title).strip() if raw_title is not None and str(raw_title).strip() else None
+
     technologies = _as_str_list(
         obj.get("technologies") if "technologies" in obj else obj.get("tech")
     )
     endpoints = _as_str_list(
         obj.get("endpoints") if "endpoints" in obj else obj.get("paths")
     )
+    if extra_endpoints:
+        endpoints = list(dict.fromkeys([*endpoints, *extra_endpoints]))
+
+    ports = _parse_ports(obj.get("ports") if "ports" in obj else obj.get("port"))
+    if extra_ports:
+        ports = sorted(set(ports) | set(extra_ports))
+
+    raw_webserver = obj.get("webserver")
+    webserver = (
+        str(raw_webserver).strip()
+        if raw_webserver is not None and str(raw_webserver).strip()
+        else None
+    )
+
+    raw_cdn = (
+        obj.get("cdn_name")
+        if obj.get("cdn_name")
+        else obj.get("cdn")
+        if obj.get("cdn")
+        else obj.get("cdn_type")
+    )
+    cdn = str(raw_cdn).strip() if raw_cdn is not None and str(raw_cdn).strip() else None
+
     extra = {k: v for k, v in obj.items() if k not in known_keys and v not in (None, "", [])}
     return EnrichmentSignals(
         cname=cname,
@@ -128,6 +260,10 @@ def _parse_signals(obj: dict[str, Any], used_hostname_key: str) -> EnrichmentSig
         http_title=http_title,
         technologies=technologies,
         endpoints=endpoints,
+        ports=ports,
+        webserver=webserver,
+        cdn=cdn,
+        dns_status=dns_status,
         extra=extra,
     )
 
@@ -135,15 +271,61 @@ def _parse_signals(obj: dict[str, Any], used_hostname_key: str) -> EnrichmentSig
 def _extract_record_from_dict(
     obj: dict[str, Any], line_number: int | None
 ) -> tuple[str | None, EnrichmentSignals, InvalidInputRecord | None]:
+    extra_ports: list[int] = []
+    extra_endpoints: list[str] = []
+
+    # Inspect embedded URL fields (httpx `url`, ffuf `url`, arjun `value`)
+    url_host: str | None = None
+    for url_key in ("url", "value"):
+        candidate = obj.get(url_key)
+        if isinstance(candidate, str) and "://" in candidate:
+            parsed_host, parsed_port, parsed_ep = _parse_url_parts(candidate)
+            if parsed_host and url_host is None:
+                url_host = parsed_host
+            if parsed_port is not None:
+                extra_ports.append(parsed_port)
+            if parsed_ep:
+                extra_endpoints.append(parsed_ep)
+
     hostname_key = next((k for k in _HOSTNAME_KEYS if k in obj), None)
-    if hostname_key is None:
+    raw_val: str | None = None
+
+    if hostname_key is not None and obj[hostname_key] is not None:
+        candidate_host, candidate_port = _extract_host_and_port(str(obj[hostname_key]))
+        if candidate_port is not None:
+            extra_ports.append(candidate_port)
+        raw_val = candidate_host
+        # For arjun_params.jsonl (`domain` may hold apex while `value` holds the exact subdomain URL)
+        # or httpx (`host` may hold an IP while `url` holds the hostname): prefer valid URL hostname
+        # if `raw_val` is invalid OR if `hostname_key == "domain"` and `url_host` is a subdomain of it.
+        norm_raw, raw_err = validate_hostname(raw_val)
+        if url_host:
+            norm_url, url_err = validate_hostname(url_host)
+            if url_err is None and norm_url is not None:
+                if raw_err is not None:
+                    raw_val = norm_url
+                elif (
+                    hostname_key == "domain"
+                    and norm_raw is not None
+                    and norm_url.endswith(f".{norm_raw}")
+                ):
+                    raw_val = norm_url
+    elif url_host is not None:
+        # ffuf_results.jsonl and URL-only JSONL objects without an explicit `host` key
+        raw_val = url_host
+    else:
         return None, EnrichmentSignals(), InvalidInputRecord(
             raw_value=json.dumps(obj, ensure_ascii=False)[:200],
             reason="object missing hostname field",
             line_number=line_number,
         )
-    raw_val = str(obj[hostname_key]) if obj[hostname_key] is not None else ""
-    signals = _parse_signals(obj, hostname_key)
+
+    signals = _parse_signals(
+        obj,
+        hostname_key,
+        extra_ports=extra_ports,
+        extra_endpoints=extra_endpoints,
+    )
     return raw_val, signals, None
 
 
@@ -179,6 +361,52 @@ def _collect_records(
             )
 
     return list(deduped.values()), invalids
+
+
+def merge_hostname_inputs(
+    primary_batches: Iterable[list[HostnameInput]],
+    enrichment_batches: Iterable[list[HostnameInput]] = (),
+    enrich_only_existing: bool = False,
+) -> list[HostnameInput]:
+    """Merge multiple input/enrichment batches by normalized hostname without losing signals.
+
+    If ``enrich_only_existing`` is True and at least one primary hostname exists,
+    enrichment batches only attach signals to hostnames already present in the
+    primary batches (useful for merging historical URLs into live DNS/HTTP hosts).
+    """
+    merged: dict[str, HostnameInput] = {}
+
+    for batch in primary_batches:
+        for rec in batch:
+            if rec.hostname in merged:
+                existing = merged[rec.hostname]
+                existing.duplicate_count += rec.duplicate_count
+                if rec.signals.has_any():
+                    existing.signals = existing.signals.merge(rec.signals)
+            else:
+                merged[rec.hostname] = HostnameInput(
+                    raw_hostname=rec.raw_hostname,
+                    hostname=rec.hostname,
+                    signals=rec.signals,
+                    duplicate_count=rec.duplicate_count,
+                )
+
+    restrict = enrich_only_existing and bool(merged)
+    for batch in enrichment_batches:
+        for rec in batch:
+            if rec.hostname in merged:
+                existing = merged[rec.hostname]
+                if rec.signals.has_any():
+                    existing.signals = existing.signals.merge(rec.signals)
+            elif not restrict:
+                merged[rec.hostname] = HostnameInput(
+                    raw_hostname=rec.raw_hostname,
+                    hostname=rec.hostname,
+                    signals=rec.signals,
+                    duplicate_count=rec.duplicate_count,
+                )
+
+    return list(merged.values())
 
 
 def _parse_json_content(text: str) -> tuple[list[HostnameInput], list[InvalidInputRecord]]:
@@ -252,11 +480,11 @@ def _parse_csv_content(text: str) -> tuple[list[HostnameInput], list[InvalidInpu
     if not reader.fieldnames:
         return [], []
     normalized_fields = {f.strip().lower(): f for f in reader.fieldnames if f}
-    if not any(k in normalized_fields for k in _HOSTNAME_KEYS):
+    if not any(k in normalized_fields for k in (*_HOSTNAME_KEYS, "url")):
         return [], [
             InvalidInputRecord(
                 raw_value=",".join(reader.fieldnames),
-                reason="CSV missing hostname column (expected one of: hostname, host, subdomain, domain)",
+                reason="CSV missing hostname column (expected one of: hostname, host, subdomain, domain, url)",
                 line_number=1,
             )
         ]
@@ -285,6 +513,34 @@ def _parse_text_lines(lines: list[str]) -> tuple[list[HostnameInput], list[Inval
     return _collect_records(raw_items)
 
 
+def _parse_url_lines(lines: list[str]) -> tuple[list[HostnameInput], list[InvalidInputRecord]]:
+    """Parse plain-text URL lists (katana, waybackurls, gau) offline into HostnameInput records."""
+    raw_items: list[tuple[str, EnrichmentSignals, int | None]] = []
+    early_invalids: list[InvalidInputRecord] = []
+
+    for idx, line in enumerate(lines, start=1):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        if "://" in stripped:
+            host, port, endpoint = _parse_url_parts(stripped)
+            if not host:
+                early_invalids.append(
+                    InvalidInputRecord(raw_value=stripped[:200], reason="could not parse URL hostname", line_number=idx)
+                )
+                continue
+            signals = EnrichmentSignals(
+                ports=[port] if port is not None else [],
+                endpoints=[endpoint] if endpoint else [],
+            )
+            raw_items.append((host, signals, idx))
+        else:
+            raw_items.append((stripped, EnrichmentSignals(), idx))
+
+    valid, invalids = _collect_records(raw_items)
+    return valid, [*early_invalids, *invalids]
+
+
 def load_hostnames_from_text(
     text: str, input_format: str = "auto"
 ) -> tuple[list[HostnameInput], list[InvalidInputRecord]]:
@@ -310,7 +566,7 @@ def load_hostnames_from_text(
         else:
             first_line = stripped.splitlines()[0].strip().lower()
             if "," in first_line and any(
-                col.strip() in _HOSTNAME_KEYS for col in first_line.split(",")
+                col.strip() in (*_HOSTNAME_KEYS, "url") for col in first_line.split(",")
             ):
                 fmt = "csv"
             else:
@@ -322,6 +578,8 @@ def load_hostnames_from_text(
         return _parse_jsonl_lines(text.splitlines())
     if fmt == "csv":
         return _parse_csv_content(text)
+    if fmt == "urls":
+        return _parse_url_lines(text.splitlines())
     return _parse_text_lines(text.splitlines())
 
 

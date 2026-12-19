@@ -60,6 +60,10 @@ class EnrichmentSignals:
     http_title: str | None = None
     technologies: list[str] = field(default_factory=list)
     endpoints: list[str] = field(default_factory=list)
+    ports: list[int] = field(default_factory=list)
+    webserver: str | None = None
+    cdn: str | None = None
+    dns_status: str | None = None
     extra: dict[str, Any] = field(default_factory=dict)
 
     def has_any(self) -> bool:
@@ -69,6 +73,10 @@ class EnrichmentSignals:
             or (self.http_title is not None and self.http_title.strip())
             or self.technologies
             or self.endpoints
+            or self.ports
+            or (self.webserver is not None and self.webserver.strip())
+            or (self.cdn is not None and self.cdn.strip())
+            or (self.dns_status is not None and self.dns_status.strip())
             or self.extra
         )
 
@@ -77,6 +85,7 @@ class EnrichmentSignals:
         merged_cname = list(dict.fromkeys([*self.cname, *other.cname]))
         merged_tech = list(dict.fromkeys([*self.technologies, *other.technologies]))
         merged_endpoints = list(dict.fromkeys([*self.endpoints, *other.endpoints]))
+        merged_ports = sorted(set(self.ports) | set(other.ports))
 
         merged_extra = dict(self.extra)
         for key, value in other.extra.items():
@@ -106,12 +115,34 @@ class EnrichmentSignals:
             if other.http_title not in merged_extra["additional_http_titles"]:
                 merged_extra["additional_http_titles"].append(other.http_title)
 
+        webserver = self.webserver if self.webserver else other.webserver
+        if self.webserver and other.webserver and self.webserver != other.webserver:
+            merged_extra.setdefault("additional_webservers", [])
+            if other.webserver not in merged_extra["additional_webservers"]:
+                merged_extra["additional_webservers"].append(other.webserver)
+
+        cdn = self.cdn if self.cdn else other.cdn
+        if self.cdn and other.cdn and self.cdn != other.cdn:
+            merged_extra.setdefault("additional_cdns", [])
+            if other.cdn not in merged_extra["additional_cdns"]:
+                merged_extra["additional_cdns"].append(other.cdn)
+
+        dns_status = self.dns_status if self.dns_status else other.dns_status
+        if self.dns_status and other.dns_status and self.dns_status != other.dns_status:
+            merged_extra.setdefault("additional_dns_statuses", [])
+            if other.dns_status not in merged_extra["additional_dns_statuses"]:
+                merged_extra["additional_dns_statuses"].append(other.dns_status)
+
         return EnrichmentSignals(
             cname=merged_cname,
             http_status=http_status,
             http_title=http_title,
             technologies=merged_tech,
             endpoints=merged_endpoints,
+            ports=merged_ports,
+            webserver=webserver,
+            cdn=cdn,
+            dns_status=dns_status,
             extra=merged_extra,
         )
 
@@ -119,10 +150,18 @@ class EnrichmentSignals:
         data: dict[str, Any] = {}
         if self.cname:
             data["cname"] = list(self.cname)
+        if self.dns_status is not None:
+            data["dns_status"] = self.dns_status
         if self.http_status is not None:
             data["http_status"] = self.http_status
         if self.http_title is not None:
             data["http_title"] = self.http_title
+        if self.webserver is not None:
+            data["webserver"] = self.webserver
+        if self.cdn is not None:
+            data["cdn"] = self.cdn
+        if self.ports:
+            data["ports"] = list(self.ports)
         if self.technologies:
             data["technologies"] = list(self.technologies)
         if self.endpoints:

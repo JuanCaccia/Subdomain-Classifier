@@ -54,7 +54,7 @@ classifier classify -i subdomains.txt --base-domain corp.example.internal
 classifier classify -i subdomains.txt -o classified.json --invalid-output invalid.json
 ```
 
-### 2. Pipelines Unix vía `stdin`
+### 2. Pipelines Unix y fusión multi-etapa de reconocimiento
 
 Tanto `classify` como `stats` aceptan datos por `stdin` (cuando se omite `-i` o se pasa `-i -`):
 
@@ -62,18 +62,38 @@ Tanto `classify` como `stats` aceptan datos por `stdin` (cuando se omite `-i` o 
 cat subdomains.txt | classifier classify --format jsonl | classifier stats
 ```
 
-Integración con herramientas de reconocimiento externas (entradas enriquecidas en JSONL con señales pasivas opcionales):
+Integración directa con pipelines de reconocimiento (`dnsx`, `httpx`, `naabu`, `katana`, `waybackurls`/`gau`, `ffuf`, `arjun`):
 
 ```bash
-cat httpx_results.jsonl | classifier classify --input-format jsonl --format jsonl > classified.jsonl
+# Clasificar solo subdominios vivos (dnsx) enriquecidos con httpx, naabu, contenido y URLs históricas
+classifier classify \
+  -i 02_probe/dns.jsonl \
+  -e 02_probe/http.jsonl \
+  -e 03_ports/ports.jsonl \
+  -e 06_content/ffuf_results.jsonl \
+  -e 06_content/arjun_params.jsonl \
+  --urls 04_crawl/katana.txt \
+  --urls 05_history/all_urls.txt \
+  -o classified.jsonl --format jsonl
+
 classifier stats -i classified.jsonl
 ```
 
+Notas de fusión multi-etapa:
+- `-i` / `--input` puede repetirse para unir múltiples listas primarias por hostname.
+- `-e` / `--enrich` y `--urls` adjuntan señales (`cname`, `http_status`, `http_title`, `tech`, `webserver`, `cdn_name`, `port`, `endpoints`) a los hostnames definidos por `-i`, evitando que subdominios muertos de URLs históricas contaminen el alcance vivo (pasá `--include-enrich-hosts` si también querés incluirlos).
+- En `httpx`, las tecnologías con versión (`"IIS:8.5"`, `"Harbor:2.10.0"`) se normalizan automáticamente para buscar contra los diccionarios de productos conservando el valor original en la evidencia.
+- En `naabu`, los puertos de servicio conocidos (p. ej. `3306`, `5432`, `6379`, `9090`) asignan categoría y los puertos no estándar (`8080`, `8443`, `3000`, etc.) se anotan como evidencia contextual `non_standard_port_exposed`.
+- En `ffuf_results.jsonl` (`url`) y `arjun_params.jsonl` (`value` + `domain`), el hostname y el path del endpoint se extraen automáticamente de forma offline.
+
 Campos opcionales soportados en entradas JSON / JSONL / CSV (nunca se sobrescriben y se preservan en `input_signals`):
-- `hostname` (o `host`, `subdomain`, `domain`, `fqdn`)
+- `hostname` (o `host`, `subdomain`, `domain`, `fqdn`, o extraído desde `url`/`value`)
 - `cname` / `cnames`
-- `http_status` / `status_code`
+- `http_status` / `status_code` / `status` (códigos de texto DNS como `"NOERROR"` se preservan en `dns_status`)
 - `http_title` / `title`
+- `webserver`
+- `cdn_name` / `cdn_type` / `cdn`
+- `port` / `ports`
 - `technologies` / `tech`
 - `endpoints` / `paths`
 
