@@ -82,6 +82,9 @@ classifier stats -i classified.jsonl
 Notas de fusión multi-etapa:
 - `-i` / `--input` puede repetirse para unir múltiples listas primarias por hostname.
 - `-e` / `--enrich` y `--urls` adjuntan señales (`cname`, `http_status`, `http_title`, `tech`, `webserver`, `cdn_name`, `port`, `endpoints`) a los hostnames definidos por `-i`, evitando que subdominios muertos de URLs históricas contaminen el alcance vivo (pasá `--include-enrich-hosts` si también querés incluirlos).
+- **Sanitización automática de endpoints**: descarta paths mayores a 120 caracteres, URLs incrustadas (`http://` dentro del path) y caracteres de payload/ruido (`%3C`, `%22`, `$`, `,`, `<`, `>`, etc.) habituales en volcados crudos de Wayback/gau.
+- **SOAP/WSDL**: endpoints `.asmx`, `.wsdl`, `.svc`, `/soap`, `?wsdl` y `/xmlrpc` se clasifican automáticamente como `api`.
+- **Triage de errores en `http_title`**: títulos que exponen errores de base de datos o ejecución (p. ej. `Login failed for user`, `SQL Server`, `Stack Trace`, `Server Error in '/' Application`, `Index of /`) generan evidencia `error_disclosure` y activan `requires_review: true` (`error_disclosure_in_title`) sin inferir nunca `vulnerability_confirmed`.
 - En `httpx`, las tecnologías con versión (`"IIS:8.5"`, `"Harbor:2.10.0"`) se normalizan automáticamente para buscar contra los diccionarios de productos conservando el valor original en la evidencia.
 - En `naabu`, los puertos de servicio conocidos (p. ej. `3306`, `5432`, `6379`, `9090`) asignan categoría y los puertos no estándar (`8080`, `8443`, `3000`, etc.) se anotan como evidencia contextual `non_standard_port_exposed`.
 - En `ffuf_results.jsonl` (`url`) y `arjun_params.jsonl` (`value` + `domain`), el hostname y el path del endpoint se extraen automáticamente de forma offline.
@@ -195,40 +198,42 @@ Ejemplo para `dev-api.example.com`:
 
 ```text
 subdomain-classifier/
-├── dictionaries/                   # Datos semánticos externos a la lógica
-│   ├── categories.json             # Catálogo extensible de categorías (kind: functional|environment|scope|modifier|fallback)
-│   ├── curated_overrides.json      # Curación manual y resolución de solapamientos
-│   ├── ambiguous_terms.json        # Términos cortos/polisémicos que activan revisión manual
-│   ├── enrichment_rules.json       # Reglas declarativas para CNAME, HTTP title, tecnologías y endpoints
-│   ├── compiled/                   # Diccionarios generados desde r2qa/subdomain-research
-│   └── custom/                     # (Opcional) Diccionarios propios del usuario
 ├── tools/
-│   └── import_subdomain_research.py # Importador offline reproducible para los CSVs de subdomain-research
+│   └── import_subdomain_research.py    # Importador offline reproducible para los CSVs de subdomain-research
 ├── src/subdomain_classifier/
-│   ├── models.py                   # Modelos tipados
-│   ├── input.py                    # Lectura (TXT/JSON/JSONL/CSV/stdin), validación y deduplicación
-│   ├── dictionaries.py             # Carga, índice hash O(1) y validación
-│   ├── tokenizer.py                # Tokenización (., -, _, números/versiones y split conservador)
-│   ├── classifier.py               # Motor determinista de 4 capas
-│   ├── scoring.py                  # Confianza heurística y `requires_review`
-│   ├── output.py                   # Serialización JSON, JSONL y CSV
-│   ├── stats.py                    # Estadísticas agregadas
-│   └── cli.py                      # Interfaz CLI
-└── tests/                          # Suite de pruebas unitarias e integración
+│   ├── dictionaries/                   # Datos semánticos empaquetados (importlib.resources)
+│   │   ├── categories.json             # Catálogo extensible de categorías
+│   │   ├── curated_overrides.json      # Curación manual, overrides y stacks (php, asp, aspnet, html5...)
+│   │   ├── ambiguous_terms.json        # Términos cortos/polisémicos que activan revisión manual
+│   │   ├── enrichment_rules.json       # Reglas para CNAME, HTTP title, errores, tech, webserver, CDN, puertos y endpoints
+│   │   ├── compiled/                   # Diccionarios generados desde r2qa/subdomain-research
+│   │   └── custom/                     # (Opcional) Diccionarios propios del usuario
+│   ├── models.py                       # Modelos tipados
+│   ├── input.py                        # Lectura (TXT/JSON/JSONL/CSV/URLs/stdin), sanitización y fusión multi-etapa
+│   ├── dictionaries.py                 # Carga vía importlib.resources, índice hash O(1) y validación
+│   ├── tokenizer.py                    # Tokenización (., -, _, números/versiones y split conservador)
+│   ├── classifier.py                   # Motor determinista de 4 capas
+│   ├── scoring.py                      # Confianza heurística y `requires_review`
+│   ├── output.py                       # Serialización JSON, JSONL y CSV
+│   ├── stats.py                        # Estadísticas agregadas
+│   └── cli.py                          # Interfaz CLI
+└── tests/                              # Suite de pruebas unitarias e integración
 ```
 
 ---
 
 ## Extensión de categorías y diccionarios sin modificar el código
 
-1. Agregar la nueva categoría en `dictionaries/categories.json`:
+Los diccionarios se empaquetan dentro del paquete Python y se cargan automáticamente vía `importlib.resources` (no requiere `--dictionaries` al instalar con `pip install .` o `pip install -e .`). Para extenderlos o sobreescribirlos externamente:
+
+1. Agregar la nueva categoría en `src/subdomain_classifier/dictionaries/categories.json` (o en una copia propia apuntada con `--dictionaries` / `SUBDOMAIN_CLASSIFIER_DICTS`):
    ```json
    "iot_telemetry": {
      "kind": "functional",
      "description": "Brokers MQTT y endpoints de telemetría IoT."
    }
    ```
-2. Crear un archivo JSON dentro de `dictionaries/custom/` (por ejemplo `dictionaries/custom/iot.json`):
+2. Crear un archivo JSON dentro de `src/subdomain_classifier/dictionaries/custom/` (por ejemplo `iot.json`):
    ```json
    {
      "schema_version": 1,
@@ -252,7 +257,7 @@ subdomain-classifier/
 ```bash
 python3 tools/import_subdomain_research.py \
   --source /ruta/local/subdomain-research \
-  --output dictionaries/compiled
+  --output src/subdomain_classifier/dictionaries/compiled
 classifier dictionaries validate
 ```
 

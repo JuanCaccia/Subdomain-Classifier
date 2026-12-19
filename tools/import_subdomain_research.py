@@ -8,7 +8,7 @@ Supports the three real schemas observed in r2qa/subdomain-research/data/:
   3. Section-headed CSV: `# Group Name` + 3-column rows (used for enriching descriptions)
 
 Usage:
-  python3 tools/import_subdomain_research.py --source /path/to/subdomain-research --output dictionaries/compiled
+  python3 tools/import_subdomain_research.py --source /path/to/subdomain-research --output src/subdomain_classifier/dictionaries/compiled
 """
 
 from __future__ import annotations

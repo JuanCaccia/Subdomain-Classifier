@@ -121,8 +121,33 @@ def _extract_host_and_port(raw: str) -> tuple[str, int | None]:
     return stripped, None
 
 
+MAX_ENDPOINT_LENGTH = 120
+_BAD_ENDPOINT_CHARS_RE = re.compile(r"""[\s<>"'$,{}|\\`;\x00-\x1f\x7f]""")
+_BAD_ENDPOINT_ENCODED_RE = re.compile(
+    r"%(?:3c|3e|22|27|00|0a|0d|60|24|7b|7d)", re.IGNORECASE
+)
+_WSDL_QUERY_RE = re.compile(r"(?:^|&)wsdl(?:=|$)", re.IGNORECASE)
+
+
+def sanitize_endpoint(raw_path: str, max_length: int = MAX_ENDPOINT_LENGTH) -> str | None:
+    """Drop overly long, corrupted, or payload-like paths (e.g. noisy Wayback dumps)."""
+    path = raw_path.strip()
+    if not path or path == "/":
+        return None
+    if not path.startswith("/"):
+        path = f"/{path}"
+    if len(path) > max_length:
+        return None
+    lower = path.lower()
+    if "http://" in lower or "https://" in lower:
+        return None
+    if _BAD_ENDPOINT_CHARS_RE.search(path) or _BAD_ENDPOINT_ENCODED_RE.search(path):
+        return None
+    return path
+
+
 def _parse_url_parts(raw_url: str) -> tuple[str | None, int | None, str | None]:
-    """Parse an HTTP(S) URL completely offline into ``(hostname, port, normalized_path)``."""
+    """Parse an HTTP(S) URL completely offline into ``(hostname, port, sanitized_path)``."""
     value = raw_url.strip()
     if not value or "://" not in value:
         return None, None, None
@@ -137,11 +162,11 @@ def _parse_url_parts(raw_url: str) -> tuple[str | None, int | None, str | None]:
         port = parts.port
     except ValueError:
         port = None
-    path = parts.path.strip()
-    if path in {"", "/"}:
-        endpoint = None
-    else:
-        endpoint = path if path.startswith("/") else f"/{path}"
+    endpoint = sanitize_endpoint(parts.path)
+    if endpoint and parts.query and _WSDL_QUERY_RE.search(parts.query):
+        lower_ep = endpoint.lower()
+        if not lower_ep.endswith((".wsdl", ".asmx", ".svc")) and len(endpoint) + 5 <= MAX_ENDPOINT_LENGTH:
+            endpoint = f"{endpoint}?wsdl"
     return host, port, endpoint
 
 
@@ -227,11 +252,23 @@ def _parse_signals(
     technologies = _as_str_list(
         obj.get("technologies") if "technologies" in obj else obj.get("tech")
     )
-    endpoints = _as_str_list(
+    raw_endpoints = _as_str_list(
         obj.get("endpoints") if "endpoints" in obj else obj.get("paths")
     )
+    endpoints = [
+        cleaned
+        for ep in raw_endpoints
+        if (cleaned := sanitize_endpoint(ep)) is not None
+    ]
     if extra_endpoints:
-        endpoints = list(dict.fromkeys([*endpoints, *extra_endpoints]))
+        endpoints = list(
+            dict.fromkeys(
+                [
+                    *endpoints,
+                    *(cleaned for ep in extra_endpoints if (cleaned := sanitize_endpoint(ep)) is not None),
+                ]
+            )
+        )
 
     ports = _parse_ports(obj.get("ports") if "ports" in obj else obj.get("port"))
     if extra_ports:

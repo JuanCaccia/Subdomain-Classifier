@@ -89,6 +89,7 @@ PROTECTED_ALNUM_TOKENS: frozenset[str] = frozenset(
         "i18n",
         "http2",
         "web3",
+        "html5",
         "c2",
         "g2",
         "s2s",
@@ -167,8 +168,12 @@ def _split_compound_conservative(
         right_entry = vocab.get(right)
         if left_entry is None or right_entry is None:
             continue
-        # At least one side must carry a semantic category (avoid splitting two context-only words)
-        if not left_entry.categories and not right_entry.categories:
+        # At least one side must carry a semantic category (or form an explicit environment+stack pair)
+        if (
+            not left_entry.categories
+            and not right_entry.categories
+            and {left_entry.semantic_role, right_entry.semantic_role} != {"environment", "stack"}
+        ):
             continue
         # Both sides should be reasonably informative (avoid splitting a single word into unrelated tiny fragments)
         if len(left) == 2 and len(right) == 2:

@@ -34,16 +34,19 @@ def evaluate_score(
 ) -> ScoreEvaluation:
     """Compute a deterministic, explainable heuristic confidence score."""
     review_reasons: list[str] = []
+    has_error_disclosure = any(ev.type == "error_disclosure" for ev in evidence)
 
     if not categories or categories == ["unknown"]:
         review_reasons.append("no_known_semantic_signal")
         if has_ambiguous_compounds:
             review_reasons.append("ambiguous_compound_token")
+        if has_error_disclosure:
+            review_reasons.append("error_disclosure_in_title")
         return ScoreEvaluation(
             confidence=0.0,
             assessment_level=AssessmentLevel.UNCLASSIFIED,
             requires_review=True,
-            review_reasons=review_reasons,
+            review_reasons=list(dict.fromkeys(review_reasons)),
         )
 
     dict_matches = [ev for ev in evidence if ev.type == "dictionary_match" and ev.category]
@@ -84,6 +87,8 @@ def evaluate_score(
         if has_ambiguous_compounds:
             base -= 0.15
             review_reasons.append("ambiguous_compound_token")
+        if has_error_disclosure:
+            review_reasons.append("error_disclosure_in_title")
         confidence = max(0.10, min(0.65, round(base, 4)))
         return ScoreEvaluation(
             confidence=confidence,
@@ -158,6 +163,9 @@ def evaluate_score(
 
     if ambiguous_dict and not non_ambiguous_dict and not external_signals:
         review_reasons.append("ambiguous_term_match")
+
+    if has_error_disclosure:
+        review_reasons.append("error_disclosure_in_title")
 
     # Heuristic cap: never report 1.00 as absolute certainty
     confidence = max(0.05, min(0.98, round(score, 4)))

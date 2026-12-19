@@ -260,6 +260,76 @@ class ReconPipelineIntegrationTests(unittest.TestCase):
             self.assertEqual(len(api_ep_ev), 1)
             self.assertIn("2 distinct endpoint(s)", api_ep_ev[0].get("detail", ""))
 
+    def test_stack_compound_splitting_and_no_false_splits(self) -> None:
+        for host, expected_tokens in [
+            ("testasp.vulnweb.com", ["test", "asp"]),
+            ("testphp.vulnweb.com", ["test", "php"]),
+            ("testhtml5.vulnweb.com", ["test", "html5"]),
+            ("testaspnet.vulnweb.com", ["test", "aspnet"]),
+        ]:
+            res = self.classifier.classify_hostname(host)
+            self.assertEqual(res.tokens, expected_tokens, host)
+            self.assertEqual(res.categories, ["development"], host)
+            self.assertEqual(res.unknown_tokens, [], host)
+            self.assertIn("compound_word_split", res.rules_applied, host)
+
+        # Ordinary words starting with env prefixes must NOT be falsely split
+        for host in ("testament.example.com", "devote.example.com"):
+            res = self.classifier.classify_hostname(host)
+            self.assertEqual(res.categories, ["unknown"], host)
+            self.assertTrue(res.requires_review, host)
+
+    def test_soap_wsdl_endpoints_and_endpoint_sanitization(self) -> None:
+        urls = "\n".join(
+            [
+                "http://testaspnet.vulnweb.com/acuservice/service.asmx?WSDL=1",
+                "http://testaspnet.vulnweb.com/legacy/handler?WSDL",
+                "http://testaspnet.vulnweb.com/soap/v1",
+                "http://testaspnet.vulnweb.com/t/fit.txt5-Excellent" + "a" * 120,
+                "http://testaspnet.vulnweb.com/t/fM11540http://evil.example/x",
+                "http://testaspnet.vulnweb.com/search/%3Cscript%3Ealert(1)%3C/script%3E",
+                "http://testaspnet.vulnweb.com/bad/%22quote%22",
+                "http://testaspnet.vulnweb.com/bad/$var,comma",
+            ]
+        )
+        records, invalids = load_hostnames_from_text(urls, input_format="urls")
+        self.assertEqual(invalids, [])
+        self.assertEqual(len(records), 1)
+        endpoints = records[0].signals.endpoints
+        self.assertEqual(
+            endpoints,
+            ["/acuservice/service.asmx", "/legacy/handler?wsdl", "/soap/v1"],
+        )
+
+        res = self.classifier.classify_record(records[0])
+        self.assertIn("api", res.categories)
+        self.assertIn("development", res.categories)
+        self.assertIn("enrichment_endpoints", res.rules_applied)
+
+    def test_http_title_error_disclosure_triggers_manual_review_without_vuln_inference(self) -> None:
+        cases = [
+            "Login failed for user 'acunetix'.",
+            "Server Error in '/' Application.",
+            "Unhandled Exception - Stack Trace",
+            "Index of /backups",
+        ]
+        for title in cases:
+            rec_line = json.dumps(
+                {
+                    "host": "testaspnet.vulnweb.com",
+                    "status_code": 500,
+                    "title": title,
+                }
+            )
+            records, _ = load_hostnames_from_text(rec_line, input_format="jsonl")
+            res = self.classifier.classify_record(records[0])
+            self.assertTrue(res.requires_review, title)
+            self.assertIn("error_disclosure_in_title", res.review_reasons, title)
+            self.assertIn("http_title_error_disclosure", res.rules_applied, title)
+            self.assertNotEqual(res.assessment_level, AssessmentLevel.VULNERABILITY_CONFIRMED, title)
+            err_evs = [ev for ev in res.evidence if ev.type == "error_disclosure"]
+            self.assertTrue(err_evs, title)
+
 
 if __name__ == "__main__":
     unittest.main()

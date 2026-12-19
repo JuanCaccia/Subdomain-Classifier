@@ -392,7 +392,7 @@ class SubdomainClassifier:
                         )
                     )
 
-        # 2. HTTP title
+        # 2. HTTP title (semantic keywords + error/debug disclosure triage patterns)
         if signals.http_title:
             title_lower = signals.http_title.lower()
             for kw_rule in rules.http_title_rules:
@@ -407,6 +407,19 @@ class SubdomainClassifier:
                             source="enrichment:http_title",
                             rule=f"http_title:{kw_rule.label}",
                             is_product=kw_rule.is_product,
+                        )
+                    )
+            for err_rule in rules.http_title_error_rules:
+                if err_rule.pattern.search(signals.http_title):
+                    rules_applied.append("http_title_error_disclosure")
+                    evidence.append(
+                        Evidence(
+                            type="error_disclosure",
+                            value=signals.http_title,
+                            category=None,
+                            source="enrichment:http_title",
+                            rule=f"error_title:{err_rule.label}",
+                            detail=f"Potential error or debug disclosure in HTTP title ({err_rule.label}); flagged for manual review",
                         )
                     )
 

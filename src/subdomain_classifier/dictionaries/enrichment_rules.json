@@ -140,11 +140,22 @@
     {"port": 15672, "category": "infrastructure", "label": "RabbitMQ Management", "is_product": true},
     {"port": 27017, "category": "database", "label": "MongoDB", "is_product": true}
   ],
+  "http_title_error_patterns": [
+    {"pattern": "login failed for user", "label": "SQL Server authentication error"},
+    {"pattern": "(?:microsoft )?sql server|odbc(?:\\s+driver)?|mysql(?:i)?\\s+error|pg_query|ora-\\d{4,5}|sqlite3?\\s+error|sql syntax", "label": "Database error disclosure"},
+    {"pattern": "stack trace|traceback \\(most recent call last\\)|unhandled exception|exception details|nullreferenceexception", "label": "Stack trace / exception disclosure"},
+    {"pattern": "server error in ['\"/]?/['\"]? application|runtime error|fatal error|parse error|whitelabel error page|werkzeug debugger", "label": "Application runtime error"},
+    {"pattern": "^index of /", "label": "Directory listing exposed"}
+  ],
   "endpoint_patterns": [
     {"pattern": "^/api(?:/|$)", "category": "api", "label": "API path"},
     {"pattern": "^/rest(?:/|$)", "category": "api", "label": "REST path"},
     {"pattern": "^/graphql(?:/|$)", "category": "api", "label": "GraphQL endpoint"},
     {"pattern": "^/v[0-9]+/", "category": "api", "label": "Versioned API path"},
+    {"pattern": "\\.(?:asmx|wsdl|svc)(?:\\?|$)", "category": "api", "label": "SOAP/WSDL endpoint"},
+    {"pattern": "(?:^|/)soap(?:/|$)", "category": "api", "label": "SOAP path"},
+    {"pattern": "(?:^|/)wsdl(?:/|$)|[?&]wsdl(?:=|$)", "category": "api", "label": "WSDL endpoint"},
+    {"pattern": "(?:^|/)xmlrpc(?:\\.php)?(?:/|$)", "category": "api", "label": "XML-RPC endpoint"},
     {"pattern": "^/(?:swagger|openapi|api-docs)(?:/|$)", "category": "documentation", "label": "API documentation path"},
     {"pattern": "^/(?:login|oauth|oauth2|saml|sso|auth)(?:/|$)", "category": "authentication", "label": "Authentication endpoint"},
     {"pattern": "^/(?:admin|wp-admin|administrator|console)(?:/|$)", "category": "administration", "label": "Administration path"},

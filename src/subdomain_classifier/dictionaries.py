@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib.resources
 import json
 import os
 import re
@@ -45,12 +46,22 @@ class PortRule:
     is_product: bool = False
 
 
+@dataclass(frozen=True)
+class ErrorDisclosureRule:
+    """Precompiled regex rule flagging error/debug disclosures in HTTP titles for manual review."""
+
+    pattern: re.Pattern[str]
+    raw_pattern: str
+    label: str
+
+
 @dataclass
 class EnrichmentRuleSet:
     """Declarative rules for matching optional passive signals."""
 
     cname_rules: list[CompiledPatternRule] = field(default_factory=list)
     http_title_rules: list[KeywordRule] = field(default_factory=list)
+    http_title_error_rules: list[ErrorDisclosureRule] = field(default_factory=list)
     technology_rules: list[KeywordRule] = field(default_factory=list)
     webserver_rules: list[KeywordRule] = field(default_factory=list)
     cdn_rules: list[KeywordRule] = field(default_factory=list)
@@ -95,12 +106,26 @@ class ValidationReport:
 
 
 def resolve_default_dictionaries_dir() -> Path:
-    """Locate the external dictionaries directory without hardcoding install paths."""
+    """Locate bundled or user-overridden dictionaries without requiring --dictionaries."""
     env_dir = os.environ.get("SUBDOMAIN_CLASSIFIER_DICTS")
     if env_dir:
         return Path(env_dir).expanduser().resolve()
 
-    # Package lives in <repo>/src/subdomain_classifier/dictionaries.py
+    # Primary: bundled package data loaded via importlib.resources (works across wheel/editable installs)
+    try:
+        pkg_resource = importlib.resources.files("subdomain_classifier").joinpath("dictionaries")
+        pkg_path = Path(str(pkg_resource))
+        if pkg_path.is_dir():
+            return pkg_path.resolve()
+    except (ModuleNotFoundError, TypeError, OSError):
+        pass
+
+    # Fallback: sibling directory next to this module
+    local_pkg_dir = Path(__file__).resolve().parent / "dictionaries"
+    if local_pkg_dir.is_dir():
+        return local_pkg_dir
+
+    # Legacy fallback: repo root or cwd
     repo_candidate = Path(__file__).resolve().parents[2] / "dictionaries"
     if repo_candidate.is_dir():
         return repo_candidate
@@ -109,7 +134,7 @@ def resolve_default_dictionaries_dir() -> Path:
     if cwd_candidate.is_dir():
         return cwd_candidate
 
-    return repo_candidate
+    return local_pkg_dir
 
 
 class DictionaryRegistry:
@@ -139,11 +164,20 @@ class DictionaryRegistry:
             if len(term) < 2 or not term.isalnum():
                 continue
             best = entries[0]
-            # Only allow non-ambiguous high-signal roles/envs/products/functions into compound splitting
+            # Only allow non-ambiguous high-signal roles/envs/products/functions/stacks into compound splitting
             if best.ambiguous or term in self.ambiguous_terms:
                 continue
-            if best.semantic_role in {"environment", "role", "product", "function", "cicd", "cloud", "scope"}:
-                if best.categories or best.semantic_role == "environment":
+            if best.semantic_role in {
+                "environment",
+                "role",
+                "product",
+                "function",
+                "cicd",
+                "cloud",
+                "scope",
+                "stack",
+            }:
+                if best.categories or best.semantic_role in {"environment", "stack"}:
                     self.compound_vocab[term] = best
 
     @classmethod
@@ -306,6 +340,14 @@ def _load_enrichment_rules(path: Path) -> EnrichmentRuleSet:
         )
         for item in data.get("http_title_keywords", [])
     ]
+    http_title_error_rules = [
+        ErrorDisclosureRule(
+            pattern=re.compile(item["pattern"], re.IGNORECASE),
+            raw_pattern=str(item["pattern"]),
+            label=str(item.get("label", item["pattern"])),
+        )
+        for item in data.get("http_title_error_patterns", [])
+    ]
     tech_rules = [
         KeywordRule(
             keyword=str(item["keyword"]).lower(),
@@ -355,6 +397,7 @@ def _load_enrichment_rules(path: Path) -> EnrichmentRuleSet:
     return EnrichmentRuleSet(
         cname_rules=cname_rules,
         http_title_rules=http_title_rules,
+        http_title_error_rules=http_title_error_rules,
         technology_rules=tech_rules,
         webserver_rules=webserver_rules,
         cdn_rules=cdn_rules,
@@ -416,6 +459,13 @@ def validate_dictionaries(dictionaries_dir: Path | None = None) -> ValidationRep
                         re.compile(item["pattern"])
                     except (KeyError, re.error) as exc:
                         errors.append(f"enrichment_rules.json:{section}[{idx}] invalid regex: {exc}")
+            for idx, item in enumerate(edata.get("http_title_error_patterns", [])):
+                try:
+                    re.compile(item["pattern"])
+                except (KeyError, re.error) as exc:
+                    errors.append(
+                        f"enrichment_rules.json:http_title_error_patterns[{idx}] invalid regex: {exc}"
+                    )
             for section in (
                 "http_title_keywords",
                 "technology_keywords",
